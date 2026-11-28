@@ -1,0 +1,2668 @@
+{
+ "defs": [
+  {
+   "slug": "bohemians",
+   "type": "club",
+   "name": "Bohemians",
+   "parents": [
+    "outros-clubes"
+   ],
+   "sort": 900
+  }
+ ],
+ "cdn": {
+  "dir": "cdn/img/p",
+  "url": "SHA"
+ },
+ "bf": {
+  "starts": "2026-11-27 03:00:00",
+  "ends": "2026-12-01 02:59:59"
+ },
+ "products": [
+  {
+   "id": "264069404",
+   "name": "Camisa Palmeiras Edição Especial All Green 2026/27 Feminina",
+   "price": 18900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG",
+    "3XG",
+    "4XG"
+   ],
+   "tags": "camisa camiseta jersey torcedor Palmeiras all green verde escuro edicao especial feminina",
+   "ents": [
+    "futebol",
+    "torcedor",
+    "camisas-de-futebol",
+    "clubes",
+    "palmeiras",
+    "brasileirao",
+    "feminina"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Feminina",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "263941712",
+   "name": "Camisa Palmeiras 2026/27 Home",
+   "price": 18900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG",
+    "3XG",
+    "4XG"
+   ],
+   "tags": "camisa camiseta jersey torcedor Palmeiras",
+   "ents": [
+    "futebol",
+    "torcedor",
+    "camisas-de-futebol",
+    "clubes",
+    "palmeiras",
+    "brasileirao"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "263859875",
+   "name": "Camisa Palmeiras Edição Especial All Green 2026/27",
+   "price": 18900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG",
+    "3XG",
+    "4XG"
+   ],
+   "tags": "camisa camiseta jersey torcedor Palmeiras all green verde escuro edicao especial",
+   "ents": [
+    "futebol",
+    "torcedor",
+    "camisas-de-futebol",
+    "clubes",
+    "palmeiras",
+    "brasileirao"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "263941720",
+   "name": "Camisa Palmeiras 1996/97 Away Retro",
+   "price": 22900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "camisa camiseta jersey retro Palmeiras",
+   "ents": [
+    "futebol",
+    "retro",
+    "camisas-de-futebol",
+    "clubes",
+    "palmeiras",
+    "brasileirao"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "264699996",
+   "name": "Camisa Vasco 2026/27 Preta Comemorativa",
+   "price": 18900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG",
+    "3XG",
+    "4XG"
+   ],
+   "tags": "camisa camiseta jersey torcedor Vasco da Gama",
+   "ents": [
+    "futebol",
+    "torcedor",
+    "camisas-de-futebol",
+    "clubes",
+    "vasco-da-gama",
+    "brasileirao"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "264699953",
+   "name": "Camisa São Paulo 2026/27 Preta Edição Especial Player Version",
+   "price": 22900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG",
+    "3XG"
+   ],
+   "tags": "camisa camiseta jersey jogador player version Sao Paulo SPFC",
+   "ents": [
+    "futebol",
+    "torcedor",
+    "camisas-de-futebol",
+    "clubes",
+    "sao-paulo",
+    "brasileirao",
+    "bundesliga"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Jogador",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "264699778",
+   "name": "Camisa Olimpia 1994 Home Retro",
+   "price": 22900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "camisa camiseta jersey retro Olimpia Paraguai",
+   "ents": [
+    "futebol",
+    "retro",
+    "camisas-de-futebol",
+    "clubes",
+    "olimpia",
+    "outras-ligas-da-america"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "264213732",
+   "name": "Camisa Palmeiras 1999 Goleiro Manga Longa Retro",
+   "price": 22900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "camisa camiseta jersey retro Palmeiras goleiro Marcos libertadores",
+   "ents": [
+    "futebol",
+    "retro",
+    "camisas-de-futebol",
+    "clubes",
+    "palmeiras",
+    "brasileirao"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "264699772",
+   "name": "Camisa Olimpia 1992 Home Retro",
+   "price": 22900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "camisa camiseta jersey retro Olimpia Paraguai",
+   "ents": [
+    "futebol",
+    "retro",
+    "camisas-de-futebol",
+    "clubes",
+    "olimpia",
+    "outras-ligas-da-america"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "264699740",
+   "name": "Camisa Celtic 2026/27 Third",
+   "price": 18900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG",
+    "3XG",
+    "4XG"
+   ],
+   "tags": "camisa camiseta jersey torcedor Celtic",
+   "ents": [
+    "futebol",
+    "torcedor",
+    "camisas-de-futebol",
+    "clubes",
+    "celtic",
+    "outras-ligas-da-europa",
+    "outros-clubes"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "264699763",
+   "name": "Camisa América 2026/27 Azul Celeste Edição Especial Manga Longa",
+   "price": 18900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG",
+    "3XG",
+    "4XG"
+   ],
+   "tags": "camisa camiseta jersey torcedor Club America Mexico",
+   "ents": [
+    "futebol",
+    "torcedor",
+    "camisas-de-futebol",
+    "clubes",
+    "america",
+    "liga-mx",
+    "outros-clubes"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "264699753",
+   "name": "Camisa América 2026/27 Preta Edição Especial",
+   "price": 18900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG",
+    "3XG",
+    "4XG"
+   ],
+   "tags": "camisa camiseta jersey torcedor Club America Mexico",
+   "ents": [
+    "futebol",
+    "torcedor",
+    "camisas-de-futebol",
+    "clubes",
+    "america",
+    "liga-mx",
+    "outros-clubes"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "264699734",
+   "name": "Camisa Brasil 2026/27 Treino Edição Especial",
+   "price": 18900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "camisa camiseta jersey torcedor Brasil treino",
+   "ents": [
+    "futebol",
+    "torcedor",
+    "camisas-de-futebol",
+    "selecoes",
+    "selecao-brasil"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "264699717",
+   "name": "Camisa Brasil 2026/27 Pantera Negra Edição Especial",
+   "price": 18900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "camisa camiseta jersey torcedor Brasil pantera negra preta edicao especial",
+   "ents": [
+    "futebol",
+    "torcedor",
+    "camisas-de-futebol",
+    "selecoes",
+    "selecao-brasil"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "264699724",
+   "name": "Camisa Brasil 2026/27 Verde Leopardo Edição Especial",
+   "price": 18900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "camisa camiseta jersey torcedor Brasil leopardo edicao especial",
+   "ents": [
+    "futebol",
+    "torcedor",
+    "camisas-de-futebol",
+    "selecoes",
+    "selecao-brasil"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "264699713",
+   "name": "Camisa Boca Juniors 2026/27 Home Manga Longa",
+   "price": 18900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG",
+    "3XG",
+    "4XG"
+   ],
+   "tags": "camisa camiseta jersey torcedor Boca Juniors",
+   "ents": [
+    "futebol",
+    "torcedor",
+    "camisas-de-futebol",
+    "clubes",
+    "boca-juniors",
+    "liga-profissional-argentina",
+    "outros-clubes"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "264699705",
+   "name": "Camisa Benfica Edição Especial Roxa",
+   "price": 18900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG",
+    "3XG",
+    "4XG"
+   ],
+   "tags": "camisa camiseta jersey torcedor Benfica roxa",
+   "ents": [
+    "futebol",
+    "torcedor",
+    "camisas-de-futebol",
+    "clubes",
+    "benfica",
+    "primeira-liga"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "264699675",
+   "name": "Camisa Barcelona 2027/28 Home",
+   "price": 18900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG",
+    "3XG",
+    "4XG"
+   ],
+   "tags": "camisa camiseta jersey torcedor Barcelona",
+   "ents": [
+    "futebol",
+    "torcedor",
+    "camisas-de-futebol",
+    "clubes",
+    "barcelona",
+    "la-liga"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "264699687",
+   "name": "Camisa Barcelona x Golf Wang 2026/27 Preta Manga Longa",
+   "price": 18900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG",
+    "3XG",
+    "4XG"
+   ],
+   "tags": "camisa camiseta jersey torcedor Barcelona Golf Wang",
+   "ents": [
+    "futebol",
+    "torcedor",
+    "camisas-de-futebol",
+    "clubes",
+    "barcelona",
+    "la-liga"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "264699666",
+   "name": "Camisa Barcelona 2026/27 Colorida Edição Especial",
+   "price": 18900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "camisa camiseta jersey torcedor Barcelona edicao especial",
+   "ents": [
+    "futebol",
+    "torcedor",
+    "camisas-de-futebol",
+    "clubes",
+    "barcelona",
+    "la-liga"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "264699658",
+   "name": "Camisa Barcelona 2026/27 Away Player Version",
+   "price": 22900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG",
+    "3XG",
+    "4XG"
+   ],
+   "tags": "camisa camiseta jersey jogador player version Barcelona",
+   "ents": [
+    "futebol",
+    "torcedor",
+    "camisas-de-futebol",
+    "clubes",
+    "barcelona",
+    "la-liga"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Jogador",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "264699635",
+   "name": "Camisa Argentina 2011/12 Home Retro",
+   "price": 22900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "camisa camiseta jersey retro Argentina Messi",
+   "ents": [
+    "futebol",
+    "retro",
+    "camisas-de-futebol",
+    "selecoes",
+    "selecao-argentina"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "264699623",
+   "name": "Camisa Argentina 2011/12 Home Manga Longa Retro",
+   "price": 22900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "camisa camiseta jersey retro Argentina",
+   "ents": [
+    "futebol",
+    "retro",
+    "camisas-de-futebol",
+    "selecoes",
+    "selecao-argentina"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "264699651",
+   "name": "Camisa Bahia 2026/27 Branca Edição Especial",
+   "price": 18900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG",
+    "3XG",
+    "4XG"
+   ],
+   "tags": "camisa camiseta jersey torcedor Bahia",
+   "ents": [
+    "futebol",
+    "torcedor",
+    "camisas-de-futebol",
+    "clubes",
+    "bahia",
+    "brasileirao"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "264699619",
+   "name": "Camisa AEK Atenas 2026/27 Away",
+   "price": 18900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG",
+    "3XG",
+    "4XG"
+   ],
+   "tags": "camisa camiseta jersey torcedor AEK Atenas",
+   "ents": [
+    "futebol",
+    "torcedor",
+    "camisas-de-futebol",
+    "clubes",
+    "aek-atenas"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "264584017",
+   "name": "Camisa Venezia 2026/27 Away",
+   "price": 18900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG",
+    "3XG",
+    "4XG"
+   ],
+   "tags": "camisa camiseta jersey torcedor Venezia",
+   "ents": [
+    "futebol",
+    "torcedor",
+    "camisas-de-futebol",
+    "clubes",
+    "venezia",
+    "serie-a",
+    "outros-clubes"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "264497507",
+   "name": "Camisa River Plate 2026/27 Preta Edição Especial Retro",
+   "price": 22900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "camisa camiseta jersey retro River Plate",
+   "ents": [
+    "futebol",
+    "retro",
+    "camisas-de-futebol",
+    "clubes",
+    "river-plate",
+    "liga-profissional-argentina",
+    "outros-clubes"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "264499924",
+   "name": "Camisa Atlético Mineiro 2026/27 Preta e Branca Comemorativa Player Version",
+   "price": 22900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG",
+    "3XG"
+   ],
+   "tags": "camisa camiseta jersey jogador player version Atletico Mineiro Galo",
+   "ents": [
+    "futebol",
+    "torcedor",
+    "camisas-de-futebol",
+    "clubes",
+    "atletico-mineiro",
+    "brasileirao"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Jogador",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "264497498",
+   "name": "Camisa Real Madrid 2026/27 Branca Edição Especial Retro",
+   "price": 22900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "camisa camiseta jersey retro Real Madrid",
+   "ents": [
+    "futebol",
+    "retro",
+    "camisas-de-futebol",
+    "clubes",
+    "real-madrid",
+    "la-liga"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "264497488",
+   "name": "Camisa Newcastle 2026/27 Third Player Version",
+   "price": 22900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG",
+    "3XG"
+   ],
+   "tags": "camisa camiseta jersey jogador player version Newcastle",
+   "ents": [
+    "futebol",
+    "torcedor",
+    "camisas-de-futebol",
+    "clubes",
+    "newcastle-united",
+    "premier-league"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Jogador",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "264497480",
+   "name": "Camisa Newcastle 2026/27 Eqt Branca Player Version Retro",
+   "price": 22900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG",
+    "3XG"
+   ],
+   "tags": "camisa camiseta jersey jogador player version Newcastle",
+   "ents": [
+    "futebol",
+    "torcedor",
+    "camisas-de-futebol",
+    "clubes",
+    "newcastle-united",
+    "premier-league"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Jogador",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "264497475",
+   "name": "Camisa Newcastle 2026/27 Away Player Version Manga Longa",
+   "price": 22900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG",
+    "3XG"
+   ],
+   "tags": "camisa camiseta jersey jogador player version Newcastle",
+   "ents": [
+    "futebol",
+    "torcedor",
+    "camisas-de-futebol",
+    "clubes",
+    "newcastle-united",
+    "premier-league"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Jogador",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "264497465",
+   "name": "Camisa Newcastle 2026/27 Away Player Version",
+   "price": 22900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG",
+    "3XG"
+   ],
+   "tags": "camisa camiseta jersey jogador player version Newcastle",
+   "ents": [
+    "futebol",
+    "torcedor",
+    "camisas-de-futebol",
+    "clubes",
+    "newcastle-united",
+    "premier-league"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Jogador",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "264497457",
+   "name": "Camisa Manchester United 2026/27 Branca Edição Especial Retro",
+   "price": 22900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "camisa camiseta jersey retro Manchester United",
+   "ents": [
+    "futebol",
+    "retro",
+    "camisas-de-futebol",
+    "clubes",
+    "manchester-united",
+    "premier-league"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "264497449",
+   "name": "Camisa Manchester United 2026/27 Preta Edição Especial Retro",
+   "price": 22900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "camisa camiseta jersey retro Manchester United",
+   "ents": [
+    "futebol",
+    "retro",
+    "camisas-de-futebol",
+    "clubes",
+    "manchester-united",
+    "premier-league"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "264497419",
+   "name": "Camisa América 2026/27 Preta Edição Especial Retro",
+   "price": 22900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "camisa camiseta jersey retro Club America Mexico",
+   "ents": [
+    "futebol",
+    "retro",
+    "camisas-de-futebol",
+    "clubes",
+    "america",
+    "liga-mx",
+    "outros-clubes"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "264497407",
+   "name": "Camisa Boca Juniors 2026/27 Home Retro",
+   "price": 22900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "camisa camiseta jersey retro Boca Juniors",
+   "ents": [
+    "futebol",
+    "retro",
+    "camisas-de-futebol",
+    "clubes",
+    "boca-juniors",
+    "liga-profissional-argentina",
+    "outros-clubes"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "264497414",
+   "name": "Camisa Celtic 2026/27 Branca Edição Especial Retro",
+   "price": 22900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "camisa camiseta jersey retro Celtic",
+   "ents": [
+    "futebol",
+    "retro",
+    "camisas-de-futebol",
+    "clubes",
+    "celtic",
+    "outras-ligas-da-europa",
+    "outros-clubes"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "264497400",
+   "name": "Camisa Bayern de Munique 2026/27 Vermelha Edição Especial",
+   "price": 18900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "camisa camiseta jersey torcedor Bayern",
+   "ents": [
+    "futebol",
+    "torcedor",
+    "camisas-de-futebol",
+    "clubes",
+    "bayern-de-munique",
+    "bundesliga"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "264497393",
+   "name": "Camisa Arsenal 2026/27 Vermelha Edição Especial Retro",
+   "price": 22900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "camisa camiseta jersey retro Arsenal",
+   "ents": [
+    "futebol",
+    "retro",
+    "camisas-de-futebol",
+    "clubes",
+    "arsenal",
+    "premier-league"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "264361212",
+   "name": "Camisa Sporting Gijón 2026/27 Away",
+   "price": 18900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG",
+    "3XG",
+    "4XG"
+   ],
+   "tags": "camisa camiseta jersey torcedor Sporting Gijon",
+   "ents": [
+    "futebol",
+    "torcedor",
+    "camisas-de-futebol",
+    "clubes",
+    "sporting-gijon",
+    "la-liga"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "264361161",
+   "name": "Camisa Santa Cruz 2026/27 Third",
+   "price": 18900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG",
+    "3XG",
+    "4XG"
+   ],
+   "tags": "camisa camiseta jersey torcedor Santa Cruz",
+   "ents": [
+    "futebol",
+    "torcedor",
+    "camisas-de-futebol",
+    "clubes",
+    "santa-cruz",
+    "brasileirao"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "264213874",
+   "name": "Camisa Santa Cruz 2026/27 Third Player Version",
+   "price": 22900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG",
+    "3XG"
+   ],
+   "tags": "camisa camiseta jersey jogador player version Santa Cruz",
+   "ents": [
+    "futebol",
+    "torcedor",
+    "camisas-de-futebol",
+    "clubes",
+    "santa-cruz",
+    "brasileirao"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Jogador",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "264361130",
+   "name": "Camisa Náutico 2026/27 Third",
+   "price": 18900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG",
+    "3XG",
+    "4XG"
+   ],
+   "tags": "camisa camiseta jersey torcedor Nautico",
+   "ents": [
+    "futebol",
+    "torcedor",
+    "camisas-de-futebol",
+    "clubes",
+    "nautico",
+    "brasileirao"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "264361115",
+   "name": "Camisa Fluminense 2026/27 Goleiro Preta",
+   "price": 18900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG",
+    "3XG",
+    "4XG"
+   ],
+   "tags": "camisa camiseta jersey torcedor Fluminense goleiro",
+   "ents": [
+    "futebol",
+    "torcedor",
+    "camisas-de-futebol",
+    "clubes",
+    "fluminense",
+    "brasileirao"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "264361100",
+   "name": "Camisa Flamengo 2026/27 Outubro Rosa",
+   "price": 18900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG",
+    "3XG",
+    "4XG"
+   ],
+   "tags": "camisa camiseta jersey torcedor Flamengo outubro rosa",
+   "ents": [
+    "futebol",
+    "torcedor",
+    "camisas-de-futebol",
+    "clubes",
+    "flamengo",
+    "brasileirao"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "264361086",
+   "name": "Camisa Cruzeiro 2011 Home Retro",
+   "price": 22900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "camisa camiseta jersey retro Cruzeiro",
+   "ents": [
+    "futebol",
+    "retro",
+    "camisas-de-futebol",
+    "clubes",
+    "cruzeiro",
+    "brasileirao"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "264361054",
+   "name": "Camisa Corinthians 2026/27 São Jorge Pré-Jogo",
+   "price": 18900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG",
+    "3XG",
+    "4XG"
+   ],
+   "tags": "camisa camiseta jersey torcedor Corinthians Sao Jorge pre jogo",
+   "ents": [
+    "futebol",
+    "torcedor",
+    "camisas-de-futebol",
+    "clubes",
+    "corinthians",
+    "brasileirao"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "264361045",
+   "name": "Camisa Corinthians 2026/27 São Jorge Pré-Jogo Player Version",
+   "price": 22900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG",
+    "3XG",
+    "4XG"
+   ],
+   "tags": "camisa camiseta jersey jogador player version Corinthians Sao Jorge pre jogo",
+   "ents": [
+    "futebol",
+    "torcedor",
+    "camisas-de-futebol",
+    "clubes",
+    "corinthians",
+    "brasileirao"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Jogador",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "264361016",
+   "name": "Camisa Botafogo 2026/27 Outubro Rosa",
+   "price": 18900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG",
+    "3XG",
+    "4XG"
+   ],
+   "tags": "camisa camiseta jersey torcedor Botafogo outubro rosa",
+   "ents": [
+    "futebol",
+    "torcedor",
+    "camisas-de-futebol",
+    "clubes",
+    "botafogo",
+    "brasileirao"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "264213989",
+   "name": "Camisa Vasco 1980 Home Retro",
+   "price": 22900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "camisa camiseta jersey retro Vasco da Gama",
+   "ents": [
+    "futebol",
+    "retro",
+    "camisas-de-futebol",
+    "clubes",
+    "vasco-da-gama",
+    "brasileirao"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "264361031",
+   "name": "Camisa Ceará 2026/27 Home",
+   "price": 18900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG",
+    "3XG",
+    "4XG"
+   ],
+   "tags": "camisa camiseta jersey torcedor Ceara",
+   "ents": [
+    "futebol",
+    "torcedor",
+    "camisas-de-futebol",
+    "clubes",
+    "ceara-sporting-club",
+    "brasileirao"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "264213966",
+   "name": "Camisa Vasco 1948 Home Retro",
+   "price": 22900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "camisa camiseta jersey retro Vasco da Gama",
+   "ents": [
+    "futebol",
+    "retro",
+    "camisas-de-futebol",
+    "clubes",
+    "vasco-da-gama",
+    "brasileirao"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "264213790",
+   "name": "Camisa Real Madrid 2026/27 Roxa Edição Especial Player Version",
+   "price": 22900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG",
+    "3XG"
+   ],
+   "tags": "camisa camiseta jersey jogador player version Real Madrid",
+   "ents": [
+    "futebol",
+    "torcedor",
+    "camisas-de-futebol",
+    "clubes",
+    "real-madrid",
+    "la-liga"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Jogador",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "264213716",
+   "name": "Camisa Holanda 2026/27 Goleiro Verde",
+   "price": 18900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG",
+    "3XG",
+    "4XG"
+   ],
+   "tags": "camisa camiseta jersey torcedor Holanda goleiro",
+   "ents": [
+    "futebol",
+    "torcedor",
+    "camisas-de-futebol",
+    "selecoes",
+    "selecao-holanda"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "264213696",
+   "name": "Camisa Holanda 2026/27 Goleiro Preta",
+   "price": 18900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG",
+    "3XG",
+    "4XG"
+   ],
+   "tags": "camisa camiseta jersey torcedor Holanda goleiro",
+   "ents": [
+    "futebol",
+    "torcedor",
+    "camisas-de-futebol",
+    "selecoes",
+    "selecao-holanda"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "264213668",
+   "name": "Camisa Manchester United 2027/28 Vermelha Edição Especial",
+   "price": 18900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG",
+    "3XG",
+    "4XG"
+   ],
+   "tags": "camisa camiseta jersey torcedor Manchester United",
+   "ents": [
+    "futebol",
+    "torcedor",
+    "camisas-de-futebol",
+    "clubes",
+    "manchester-united",
+    "premier-league"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "264213639",
+   "name": "Camisa Manchester United 2024/25 Away",
+   "price": 18900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "camisa camiseta jersey torcedor Manchester United",
+   "ents": [
+    "futebol",
+    "torcedor",
+    "camisas-de-futebol",
+    "clubes",
+    "manchester-united",
+    "premier-league"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "263941681",
+   "name": "Camisa Flamengo 2026/27 Preta Edição Especial",
+   "price": 18900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "camisa camiseta jersey torcedor Flamengo",
+   "ents": [
+    "futebol",
+    "torcedor",
+    "camisas-de-futebol",
+    "clubes",
+    "flamengo",
+    "brasileirao"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "264213604",
+   "name": "Camisa Flamengo 2026/27 Preta Edição Especial Player Version",
+   "price": 22900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG",
+    "3XG",
+    "4XG"
+   ],
+   "tags": "camisa camiseta jersey jogador player version Flamengo",
+   "ents": [
+    "futebol",
+    "torcedor",
+    "camisas-de-futebol",
+    "clubes",
+    "flamengo",
+    "brasileirao"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Jogador",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "264213581",
+   "name": "Camisa Cruzeiro 2026/27 Away Player Version",
+   "price": 22900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG",
+    "3XG",
+    "4XG"
+   ],
+   "tags": "camisa camiseta jersey jogador player version Cruzeiro",
+   "ents": [
+    "futebol",
+    "torcedor",
+    "camisas-de-futebol",
+    "clubes",
+    "cruzeiro",
+    "brasileirao"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Jogador",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "264213497",
+   "name": "Camisa Barcelona 2026/27 Ciano Comemorativa Player Version Manga Longa",
+   "price": 22900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG",
+    "3XG",
+    "4XG"
+   ],
+   "tags": "camisa camiseta jersey jogador player version Barcelona",
+   "ents": [
+    "futebol",
+    "torcedor",
+    "camisas-de-futebol",
+    "clubes",
+    "barcelona",
+    "la-liga"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Jogador",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "264213532",
+   "name": "Camisa Barcelona 2026/27 Azul e Grená Edição Especial Player Version",
+   "price": 22900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG",
+    "3XG"
+   ],
+   "tags": "camisa camiseta jersey jogador player version Barcelona",
+   "ents": [
+    "futebol",
+    "torcedor",
+    "camisas-de-futebol",
+    "clubes",
+    "barcelona",
+    "la-liga"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Jogador",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "264213459",
+   "name": "Camisa Bahia 1998/99 Home Retro",
+   "price": 22900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "camisa camiseta jersey retro Bahia",
+   "ents": [
+    "futebol",
+    "retro",
+    "camisas-de-futebol",
+    "clubes",
+    "bahia",
+    "brasileirao"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "264213449",
+   "name": "Camisa Bahia 1996 Home Retro",
+   "price": 22900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "camisa camiseta jersey retro Bahia",
+   "ents": [
+    "futebol",
+    "retro",
+    "camisas-de-futebol",
+    "clubes",
+    "bahia",
+    "brasileirao"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "264213441",
+   "name": "Camisa Bahia 1996 Away Retro",
+   "price": 22900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "camisa camiseta jersey retro Bahia",
+   "ents": [
+    "futebol",
+    "retro",
+    "camisas-de-futebol",
+    "clubes",
+    "bahia",
+    "brasileirao"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "264213429",
+   "name": "Camisa Bahia 1988 Home Retro",
+   "price": 22900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "camisa camiseta jersey retro Bahia",
+   "ents": [
+    "futebol",
+    "retro",
+    "camisas-de-futebol",
+    "clubes",
+    "bahia",
+    "brasileirao"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "264213416",
+   "name": "Camisa Arsenal 2027/28 Preta Edição Especial",
+   "price": 18900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG",
+    "3XG",
+    "4XG"
+   ],
+   "tags": "camisa camiseta jersey torcedor Arsenal",
+   "ents": [
+    "futebol",
+    "torcedor",
+    "camisas-de-futebol",
+    "clubes",
+    "arsenal",
+    "premier-league"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "264069389",
+   "name": "Camisa Napoli 2026/27 Vermelha Edição Especial",
+   "price": 18900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG",
+    "3XG",
+    "4XG"
+   ],
+   "tags": "camisa camiseta jersey torcedor Napoli",
+   "ents": [
+    "futebol",
+    "torcedor",
+    "camisas-de-futebol",
+    "clubes",
+    "napoli",
+    "serie-a"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "264069414",
+   "name": "Camisa River Plate 2027/28 Vermelha Edição Especial Retro",
+   "price": 22900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "camisa camiseta jersey retro River Plate",
+   "ents": [
+    "futebol",
+    "retro",
+    "camisas-de-futebol",
+    "clubes",
+    "river-plate",
+    "liga-profissional-argentina",
+    "outros-clubes"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "264069382",
+   "name": "Camisa Napoli 2026/27 Preta Edição Especial",
+   "price": 18900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG",
+    "3XG",
+    "4XG"
+   ],
+   "tags": "camisa camiseta jersey torcedor Napoli",
+   "ents": [
+    "futebol",
+    "torcedor",
+    "camisas-de-futebol",
+    "clubes",
+    "napoli",
+    "serie-a"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "264069373",
+   "name": "Camisa Manchester United 2026/27 Vermelha Edição Especial Retro",
+   "price": 22900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "camisa camiseta jersey retro Manchester United",
+   "ents": [
+    "futebol",
+    "retro",
+    "camisas-de-futebol",
+    "clubes",
+    "manchester-united",
+    "premier-league"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "264069269",
+   "name": "Camisa Como 1907 2026/27 Azul Manga Longa Retro",
+   "price": 22900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "camisa camiseta jersey retro Como",
+   "ents": [
+    "futebol",
+    "retro",
+    "camisas-de-futebol",
+    "clubes",
+    "como",
+    "serie-a"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "264069266",
+   "name": "Camisa Bohemians 2026/27 Verde Edição Especial",
+   "price": 18900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG",
+    "3XG",
+    "4XG"
+   ],
+   "tags": "camisa camiseta jersey torcedor Bohemians Dublin",
+   "ents": [
+    "futebol",
+    "torcedor",
+    "camisas-de-futebol",
+    "clubes",
+    "bohemians"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "264069235",
+   "name": "Camisa Atlas 1995/96 Home Retro",
+   "price": 22900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "camisa camiseta jersey retro Atlas Mexico",
+   "ents": [
+    "futebol",
+    "retro",
+    "camisas-de-futebol",
+    "clubes",
+    "atlas",
+    "liga-mx"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "263859785",
+   "name": "Camisa Bohemians 2026/27 Laranja Edição Especial",
+   "price": 18900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG",
+    "3XG",
+    "4XG"
+   ],
+   "tags": "camisa camiseta jersey torcedor Bohemians Dublin",
+   "ents": [
+    "futebol",
+    "torcedor",
+    "camisas-de-futebol",
+    "clubes",
+    "bohemians"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "264069222",
+   "name": "Camisa Atlas 1995/96 Home Manga Longa Retro",
+   "price": 22900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "camisa camiseta jersey retro Atlas Mexico",
+   "ents": [
+    "futebol",
+    "retro",
+    "camisas-de-futebol",
+    "clubes",
+    "atlas",
+    "liga-mx"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "263941742",
+   "name": "Camisa São Paulo 2005 Away Retro",
+   "price": 22900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "camisa camiseta jersey retro Sao Paulo SPFC mundial",
+   "ents": [
+    "futebol",
+    "retro",
+    "camisas-de-futebol",
+    "clubes",
+    "sao-paulo",
+    "brasileirao",
+    "bundesliga"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "263941733",
+   "name": "Camisa Santos 1997/98 Away Retro",
+   "price": 22900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "camisa camiseta jersey retro Santos",
+   "ents": [
+    "futebol",
+    "retro",
+    "camisas-de-futebol",
+    "clubes",
+    "santos",
+    "brasileirao"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "263941728",
+   "name": "Camisa Santos 1994 Away Retro",
+   "price": 22900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "camisa camiseta jersey retro Santos",
+   "ents": [
+    "futebol",
+    "retro",
+    "camisas-de-futebol",
+    "clubes",
+    "santos",
+    "brasileirao"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "263941698",
+   "name": "Camisa Fluminense 1995 Home Retro",
+   "price": 22900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "camisa camiseta jersey retro Fluminense",
+   "ents": [
+    "futebol",
+    "retro",
+    "camisas-de-futebol",
+    "clubes",
+    "fluminense",
+    "brasileirao"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "263941706",
+   "name": "Camisa Fluminense 2010 Away Retro",
+   "price": 22900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "camisa camiseta jersey retro Fluminense",
+   "ents": [
+    "futebol",
+    "retro",
+    "camisas-de-futebol",
+    "clubes",
+    "fluminense",
+    "brasileirao"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "263941687",
+   "name": "Camisa Fluminense 1994 Away Retro",
+   "price": 22900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "camisa camiseta jersey retro Fluminense",
+   "ents": [
+    "futebol",
+    "retro",
+    "camisas-de-futebol",
+    "clubes",
+    "fluminense",
+    "brasileirao"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "263941673",
+   "name": "Camisa Cruzeiro 2017 Third Retro",
+   "price": 22900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "camisa camiseta jersey retro Cruzeiro",
+   "ents": [
+    "futebol",
+    "retro",
+    "camisas-de-futebol",
+    "clubes",
+    "cruzeiro",
+    "brasileirao"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "263941669",
+   "name": "Camisa Corinthians 2000 Branca Aniversário Retro",
+   "price": 22900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "camisa camiseta jersey retro Corinthians",
+   "ents": [
+    "futebol",
+    "retro",
+    "camisas-de-futebol",
+    "clubes",
+    "corinthians",
+    "brasileirao"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "263859904",
+   "name": "Camisa Real Madrid 2026/27 Preta Clássica Retro",
+   "price": 22900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "camisa camiseta jersey retro Real Madrid",
+   "ents": [
+    "futebol",
+    "retro",
+    "camisas-de-futebol",
+    "clubes",
+    "real-madrid",
+    "la-liga"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "263859900",
+   "name": "Camisa Rayo Vallecano 2026/27 Azul Edição Especial",
+   "price": 18900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG",
+    "3XG",
+    "4XG"
+   ],
+   "tags": "camisa camiseta jersey torcedor Rayo Vallecano",
+   "ents": [
+    "futebol",
+    "torcedor",
+    "camisas-de-futebol",
+    "clubes",
+    "rayo-vallecano",
+    "la-liga"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "263859895",
+   "name": "Camisa PSV 1990 Home Retro",
+   "price": 22900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "camisa camiseta jersey retro PSV Eindhoven",
+   "ents": [
+    "futebol",
+    "retro",
+    "camisas-de-futebol",
+    "clubes",
+    "psv-eindhoven",
+    "outras-ligas-da-europa"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "263859889",
+   "name": "Camisa PSG 2026/27 Rosa Beam Energy Player Version",
+   "price": 22900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG",
+    "3XG"
+   ],
+   "tags": "camisa camiseta jersey jogador player version PSG Paris Saint Germain",
+   "ents": [
+    "futebol",
+    "torcedor",
+    "camisas-de-futebol",
+    "clubes",
+    "paris-saint-germain",
+    "ligue-1"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Jogador",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "263859881",
+   "name": "Camisa PSG 2026/27 Vermelha Global Energy Player Version",
+   "price": 22900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG",
+    "3XG"
+   ],
+   "tags": "camisa camiseta jersey jogador player version PSG Paris Saint Germain",
+   "ents": [
+    "futebol",
+    "torcedor",
+    "camisas-de-futebol",
+    "clubes",
+    "paris-saint-germain",
+    "ligue-1"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Jogador",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "263859868",
+   "name": "Camisa México 2026/27 Branca Retro",
+   "price": 22900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "camisa camiseta jersey retro Mexico",
+   "ents": [
+    "futebol",
+    "retro",
+    "camisas-de-futebol",
+    "selecoes",
+    "selecao-mexico"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "263859850",
+   "name": "Camisa Inter Miami x GTA VI Leonida 2026/27 Rosa Edição Especial",
+   "price": 18900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG",
+    "3XG"
+   ],
+   "tags": "camisa camiseta jersey torcedor Inter Miami GTA 6 GTA VI Leonida Messi",
+   "ents": [
+    "futebol",
+    "torcedor",
+    "camisas-de-futebol",
+    "clubes",
+    "inter-miami",
+    "mls",
+    "outros-clubes"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "263859839",
+   "name": "Camisa Inter Miami x GTA VI Leonida 2026/27 Rosa Edição Especial Player Version",
+   "price": 22900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG",
+    "3XG"
+   ],
+   "tags": "camisa camiseta jersey jogador player version Inter Miami GTA 6 GTA VI Leonida Messi",
+   "ents": [
+    "futebol",
+    "torcedor",
+    "camisas-de-futebol",
+    "clubes",
+    "inter-miami",
+    "mls",
+    "outros-clubes"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Jogador",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "263859825",
+   "name": "Camisa Colo-Colo 2026/27 Branca Pré-Jogo",
+   "price": 18900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG",
+    "3XG",
+    "4XG"
+   ],
+   "tags": "camisa camiseta jersey torcedor Colo Colo",
+   "ents": [
+    "futebol",
+    "torcedor",
+    "camisas-de-futebol",
+    "clubes",
+    "colo-colo",
+    "outras-ligas-da-america",
+    "outros-clubes"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "263859816",
+   "name": "Camisa CD Castellón 2026/27 Away",
+   "price": 18900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG",
+    "3XG",
+    "4XG"
+   ],
+   "tags": "camisa camiseta jersey torcedor Castellon",
+   "ents": [
+    "futebol",
+    "torcedor",
+    "camisas-de-futebol",
+    "clubes",
+    "castellon"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "263859767",
+   "name": "Camisa Bayern de Munique 1994 Home Retro",
+   "price": 22900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "camisa camiseta jersey retro Bayern",
+   "ents": [
+    "futebol",
+    "retro",
+    "camisas-de-futebol",
+    "clubes",
+    "bayern-de-munique",
+    "bundesliga"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "263859763",
+   "name": "Camisa Barcelona Goleiro Amarela",
+   "price": 18900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG",
+    "3XG",
+    "4XG"
+   ],
+   "tags": "camisa camiseta jersey torcedor Barcelona goleiro",
+   "ents": [
+    "futebol",
+    "torcedor",
+    "camisas-de-futebol",
+    "clubes",
+    "barcelona",
+    "la-liga"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey",
+   "weight": 400
+  },
+  {
+   "id": "263859757",
+   "name": "Camisa Barcelona Preta Edição Especial",
+   "price": 18900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG",
+    "3XG",
+    "4XG"
+   ],
+   "tags": "camisa camiseta jersey torcedor Barcelona edicao especial",
+   "ents": [
+    "futebol",
+    "torcedor",
+    "camisas-de-futebol",
+    "clubes",
+    "barcelona",
+    "la-liga"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey",
+   "weight": 400
+  }
+ ]
+}
