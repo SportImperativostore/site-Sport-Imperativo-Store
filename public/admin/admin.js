@@ -167,7 +167,7 @@ async function orderPage(id) {
     let ph = String(c.whatsapp || c.phone || '').replace(/[^0-9]/g, ''); if (ph && !ph.startsWith('55')) ph = '55' + ph;
     const track = (o.shipments || []).find((s) => s.code);
     const upd = () => { $('#wa-go').href = ph ? `https://wa.me/${ph}?text=${encodeURIComponent($('#wa-msg').value)}` : '#'; $('#wa-to').textContent = ph ? 'para +' + ph : 'Cliente sem telefone no pedido.'; };
-    const fill = () => { $('#wa-msg').value = waText($('#wa-tpl').value, { nome: String(c.name || '').trim().split(' ')[0], ref: o.ref || o.id, total: brl(o.total), link: o.orderLink, items: o.items.map((i) => '• ' + i.name + (i.size ? ' (' + i.size + ')' : '')).join(String.fromCharCode(10)), track }); upd(); };
+    const fill = () => { $('#wa-msg').value = waText($('#wa-tpl').value, { nome: ((n) => n.charAt(0).toUpperCase() + n.slice(1).toLowerCase())(String(c.name || '').trim().split(' ')[0]), ref: o.ref || o.id, total: brl(o.total), link: o.orderLink, items: o.items.map((i) => '• ' + i.name + (i.size ? ' (' + i.size + ')' : '')).join(String.fromCharCode(10)), track }); upd(); };
     $('#wa-tpl').onchange = fill; $('#wa-msg').oninput = upd; fill();
     $('#wa-copy').onclick = async () => { await navigator.clipboard.writeText($('#wa-msg').value); toast('Mensagem copiada.'); };
   }
