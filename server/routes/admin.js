@@ -202,7 +202,7 @@ r.get('/orders/:id', async (req, res) => {
   const sos = await q.all('SELECT so.*, s.name supplier_name, s.channel FROM supplier_orders so LEFT JOIN suppliers s ON s.id=so.supplier_id WHERE so.order_id=?', o.id);
   const comm = await q.all('SELECT id,direction,kind,body,wa_message_id,status,created_at FROM comm_log WHERE order_id=? ORDER BY id', o.id);
   const events = await q.all('SELECT status,note,created_at FROM order_events WHERE order_id=? ORDER BY id', o.id);
-  res.json({ ...(await orders.orderView(o)), status: o.status, statusLabel: orders.STATUS[o.status], events, comm, customer: JSON.parse(o.customer), items, notes: o.notes, supplierOrders: sos.map((x) => ({ ...x, log: JSON.parse(x.log || '[]') })), shipments: await q.all('SELECT * FROM shipments WHERE order_id=?', o.id), payments: await q.all('SELECT id,provider,method,status,amount_cents,paid_at,external_id FROM payments WHERE order_id=?', o.id), statuses: orders.STATUS });
+  res.json({ ...(await orders.orderView(o)), orderLink: `${(process.env.PUBLIC_URL || 'https://sportimperativostore.com.br').replace(/[/]+$/, '')}/pedido/${o.id}?t=${o.access_token}`, status: o.status, statusLabel: orders.STATUS[o.status], events, comm, customer: JSON.parse(o.customer), items, notes: o.notes, supplierOrders: sos.map((x) => ({ ...x, log: JSON.parse(x.log || '[]') })), shipments: await q.all('SELECT * FROM shipments WHERE order_id=?', o.id), payments: await q.all('SELECT id,provider,method,status,amount_cents,paid_at,external_id FROM payments WHERE order_id=?', o.id), statuses: orders.STATUS });
 });
 r.put('/orders/:id/status', async (req, res) => {
   const st = req.body.status;

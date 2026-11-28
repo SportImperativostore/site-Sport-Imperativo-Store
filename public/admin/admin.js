@@ -133,11 +133,27 @@ async function ordersList(qs) {
   <div class="tw"><table><thead><tr><th>#</th><th>Data</th><th>Cliente</th><th>Itens</th><th>Total</th><th>Pgto</th><th>Status</th><th></th></tr></thead><tbody>${rows.map((o) => `<tr><td><b>#${o.ref || o.id}</b></td><td>${dt(o.created_at)}</td><td>${e(o.customer)}</td><td>${o.items || 0}</td><td>${brl(o.total)}</td><td>${e(o.method || '')}</td><td><span class="pill ${STAT_PILL[o.status] || ''}">${e(o.statusLabel)}</span></td><td><a class="btn sm ghost" href="#/orders/${o.id}">Abrir</a></td></tr>`).join('') || '<tr><td colspan="8">Nenhum pedido.</td></tr>'}</tbody></table></div>`);
   $('#go').onclick = () => { location.hash = `#/orders?status=${$('#st').value}&q=${encodeURIComponent($('#q').value)}`; };
 }
+const WA_TPL = [['pending', 'Pagamento pendente (ajuda para pagar)'], ['pix', 'Pix não passou (limite do banco)'], ['paid', 'Pagamento aprovado'], ['shipped', 'Pedido enviado + rastreio'], ['delivered', 'Pedido entregue (pedir avaliação)'], ['free', 'Mensagem livre']];
+const waDefault = (st) => (st === 'payment_pending' ? 'pending' : ['shipped', 'in_transit'].includes(st) ? 'shipped' : st === 'delivered' ? 'delivered' : ['paid', 'awaiting_supplier', 'sent_supplier', 'supplier_confirmed', 'preparing'].includes(st) ? 'paid' : 'free');
+function waText(k, d) {
+  const N = String.fromCharCode(10), NN = N + N;
+  const oi = `Olá, ${d.nome || 'tudo bem'}! Aqui é da Sport Imperativo 😊`;
+  if (k === 'pending') return oi + NN + `Vimos que o seu pedido #${d.ref} (${d.total}) ainda está aguardando pagamento:` + N + d.items + NN + 'Teve alguma dificuldade? Se precisar, te ajudo por aqui. Você pode pagar pelo link do pedido:' + N + d.link;
+  if (k === 'pix') return oi + NN + `Sobre o seu pedido #${d.ref} (${d.total}): se o Pix não passou, normalmente é o limite de Pix do banco (à noite costuma ser R$ 1.000). Você pode:` + N + '1) aumentar o limite no app do banco e pagar de novo;' + N + '2) pagar no cartão em até 12x;' + N + '3) dividir em dois pedidos menores.' + NN + 'Link do pedido: ' + d.link + NN + 'Qualquer dúvida, é só chamar!';
+  if (k === 'paid') return oi + NN + `O pagamento do seu pedido #${d.ref} foi aprovado ✅ Já estamos cuidando de tudo e te avisamos assim que for enviado.` + NN + 'Acompanhe aqui: ' + d.link;
+  if (k === 'shipped') return oi + NN + `Seu pedido #${d.ref} foi enviado! 📦` + (d.track ? N + 'Rastreio: ' + d.track.code + (d.track.url ? N + d.track.url : '') : '') + NN + 'Acompanhe aqui: ' + d.link;
+  if (k === 'delivered') return oi + NN + `Seu pedido #${d.ref} chegou? Esperamos que tenha gostado! Se puder, manda uma foto com a camisa ou deixa sua avaliação no site, ajuda muito a gente 🙏`;
+  return oi + NN;
+}
 async function orderPage(id) {
   const o = await api('/admin/orders/' + id); const c = o.customer, a = o.address;
   shell('orders', `<h1>Pedido #${o.ref || o.id} <span class="pill ${STAT_PILL[o.status] || ''}">${e(o.statusLabel)}</span></h1>
   <div class="grid2"><div class="card"><b>Cliente</b><p>${e(c.name)}<br>CPF ${e(c.cpf)} • ${e(c.email)}<br>Tel ${e(c.phone)} • WhatsApp ${e(c.whatsapp || '')}</p><b style="display:block;margin-top:10px">Entrega</b><p>${e(a.street)}, ${e(a.number)} ${e(a.complement || '')}<br>${e(a.district)} — ${e(a.city)}/${e(a.state)} • CEP ${e(a.cep)}</p>
     <p style="margin-top:8px">${o.shipping_info.map((g) => `<span class="pill ${g.id === 'import' ? 'y' : 'g'}">${e(g.title)}: ${e(g.carrier || '')} ${g.price ? brl(g.price) : 'grátis'}</span>`).join(' ')}</p></div>
+  <div class="card" id="wa-card"><b>💬 Mensagem para o cliente (WhatsApp)</b>
+    <div class="toolbar" style="margin-top:8px"><select id="wa-tpl">${WA_TPL.map(([k, l]) => `<option value="${k}" ${k === waDefault(o.status) ? 'selected' : ''}>${l}</option>`).join('')}</select></div>
+    <textarea id="wa-msg" rows="6" style="margin-top:6px;width:100%"></textarea>
+    <div class="toolbar" style="margin-top:6px"><a class="btn green" id="wa-go" target="_blank" rel="noopener">Enviar no WhatsApp</a><button class="btn sm ghost" id="wa-copy">Copiar mensagem</button><small id="wa-to" style="color:var(--mut)"></small></div></div>
   <div class="card"><b>Alterar status</b><div class="toolbar" style="margin-top:8px"><select id="newst">${Object.entries(o.statuses).map(([k, l]) => `<option value="${k}" ${k === o.status ? 'selected' : ''}>${e(l)}</option>`).join('')}</select><button class="btn" id="setst">Atualizar</button></div>
     <b>Pagamento</b>${o.payments.map((p) => `<p>${e(p.provider)} • ${e(p.method)} • <span class="pill ${p.status === 'approved' ? 'g' : 'y'}">${e(p.status)}</span> • ${brl(p.amount_cents)} ${p.paid_at ? '• ' + dt(p.paid_at) : ''}</p>`).join('')}
     <p>Subtotal ${brl(o.subtotal)} • Desc. ${brl(o.discount)} • Frete ${brl(o.shipping)} • <b>Total ${brl(o.total)}</b> ${o.coupon ? '• Cupom ' + e(o.coupon) : ''}</p></div></div>
@@ -147,6 +163,14 @@ async function orderPage(id) {
   <div class="card"><b>Histórico</b><table style="margin-top:8px">${o.events.slice().reverse().map((ev) => `<tr><td>${dt(ev.created_at)}</td><td>${e(ev.note || ev.status)}</td></tr>`).join('')}</table></div>
   <a class="btn ghost" href="#/orders">← Voltar</a>`);
   const act = (sel, fn) => $$(sel).forEach((b) => b.addEventListener('click', async (ev) => { try { await fn(b, ev); } catch (err) { toast(err.message, true); } }));
+  { // mensagem pronta ao cliente: abre o WhatsApp com o texto preenchido; você confere e aperta enviar
+    let ph = String(c.whatsapp || c.phone || '').replace(/[^0-9]/g, ''); if (ph && !ph.startsWith('55')) ph = '55' + ph;
+    const track = (o.shipments || []).find((s) => s.code);
+    const upd = () => { $('#wa-go').href = ph ? `https://wa.me/${ph}?text=${encodeURIComponent($('#wa-msg').value)}` : '#'; $('#wa-to').textContent = ph ? 'para +' + ph : 'Cliente sem telefone no pedido.'; };
+    const fill = () => { $('#wa-msg').value = waText($('#wa-tpl').value, { nome: String(c.name || '').trim().split(' ')[0], ref: o.ref || o.id, total: brl(o.total), link: o.orderLink, items: o.items.map((i) => '• ' + i.name + (i.size ? ' (' + i.size + ')' : '')).join(String.fromCharCode(10)), track }); upd(); };
+    $('#wa-tpl').onchange = fill; $('#wa-msg').oninput = upd; fill();
+    $('#wa-copy').onclick = async () => { await navigator.clipboard.writeText($('#wa-msg').value); toast('Mensagem copiada.'); };
+  }
   $('#setst').onclick = async () => { await api(`/admin/orders/${id}/status`, { method: 'PUT', body: { status: $('#newst').value } }); toast('Status atualizado.'); orderPage(id); };
   act('[data-copy]', async (b) => { await navigator.clipboard.writeText(o.supplierOrders.find((s) => s.id == b.dataset.copy).message); toast('Mensagem copiada.'); });
   act('[data-auto]', async (b) => { const r = await api(`/admin/supplier-orders/${b.dataset.auto}/send`, { method: 'POST', body: {} }); toast(r.sent ? 'Pedido enviado ao fornecedor.' : r.manual ? 'API não configurada: use o envio manual.' : r.skipped ? 'Já enviado — nada foi duplicado.' : 'Falha: ' + (r.error || ''), !r.sent && !r.skipped && !r.manual); orderPage(id); });
