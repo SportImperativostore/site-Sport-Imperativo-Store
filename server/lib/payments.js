@@ -93,7 +93,7 @@ const asaas = async (method, url, body) => {
 };
 async function createAsaasPix(order) {
   const c = JSON.parse(order.customer);
-  const cus = await asaas('POST', '/customers', { name: c.name, cpfCnpj: c.cpf, email: c.email, mobilePhone: String(c.phone || '').replace(/D/g, '').replace(/^55/, '') || undefined, externalReference: 'order-' + order.id, notificationDisabled: true });
+  const cus = await asaas('POST', '/customers', { name: c.name, cpfCnpj: c.cpf, email: c.email, mobilePhone: String(c.phone || '').replace(/\D/g, '').replace(/^55/, '') || undefined, externalReference: 'order-' + order.id, notificationDisabled: true });
   const due = new Date(Date.now() + 24 * 3600 * 1000).toISOString().slice(0, 10);
   const pay = await asaas('POST', '/payments', { customer: cus.id, billingType: 'PIX', value: order.total_cents / 100, dueDate: due, externalReference: String(order.id), description: `Pedido SIS-${10000 + order.id} - Sport Imperativo Store` });
   const qr = await asaas('GET', `/payments/${pay.id}/pixQrCode`);
@@ -114,7 +114,7 @@ async function handleAsaasWebhook(headers, body) {
 
 /* InfinitePay: checkout hospedado (Pix e cartão em até 12x). O cartão nunca passa por este servidor. */
 async function createInfinitePay(order, customer, baseUrl) {
-  const phone = String(customer.phone || '').replace(/D/g, '');
+  const phone = String(customer.phone || '').replace(/\D/g, '');
   const back = `${baseUrl}/pedido/${order.id}?t=${order.access_token}`;
   const body = {
     handle: ipHandle(), order_nsu: String(order.id), redirect_url: back, webhook_url: `${baseUrl}/api/webhooks/infinitepay`,
