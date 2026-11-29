@@ -191,7 +191,7 @@ function buildMobileMenu() {
 const NOTIFY_UNTIL = Date.parse('2026-11-27T03:00:00Z');
 function notifyFab() {
   if (Date.now() >= NOTIFY_UNTIL) {
-    const m = $('#topbar-msg'); const BF_END = Date.parse('2026-12-01T03:00:00Z');
+    const m = $('#topbar-msg'); const BF_END = Date.parse('2026-11-30T03:00:00Z');
     if (m && !(state.config.settings.payments_notice || '').trim()) m.textContent = Date.now() < BF_END ? '🖤 BLACK FRIDAY: R$ 40 OFF em todos os produtos • torcedor R$ 149 • retrô R$ 189 • Frete grátis nos importados • Pix 5% OFF' : '🛒 Frete grátis nos importados • Pix com 5% OFF • até 12x no cartão';
     return;
   }
