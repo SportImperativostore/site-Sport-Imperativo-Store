@@ -154,7 +154,18 @@ async function listProducts(f, page = 1, per = 24) {
   ]);
   return { total: tot.c, page, per, items: await cards(rows) };
 }
-async function facets(f) {
+/* Cache em memória (por instância) para consultas pesadas do catálogo: economiza leituras do Turso. */
+const MEMO = new Map();
+async function memo(key, ttlMs, fn) {
+  const hit = MEMO.get(key);
+  if (hit && hit.exp > Date.now()) return hit.val;
+  const val = await fn();
+  if (MEMO.size > 500) MEMO.delete(MEMO.keys().next().value);
+  MEMO.set(key, { val, exp: Date.now() + ttlMs });
+  return val;
+}
+async function facets(f) { return memo('f:' + JSON.stringify(f), 15 * 60000, () => facetsRaw(f)); }
+async function facetsRaw(f) {
   if (f.q && !f.qc) f = { ...f, qc: await search.parse(f.q) };
   const { where, args } = buildFilters(f);
   const ids = JSON.stringify((await q.all(`SELECT p.id FROM products p WHERE ${where}`, ...args)).map((r) => r.id));
@@ -189,10 +200,13 @@ async function buildMenu() {
   return ents.filter((e) => e.type === 'sport').sort((x, y) => x.sort - y.sort).map((s) => ({ name: s.name, slug: s.slug, path: '/' + s.slug, items: sorted(s.id).map((k) => build(k, s, [], 1)) }));
 }
 
-module.exports = { pricing, cards, fullProduct, reindexProduct, recalcRating, listProducts, facets, buildMenu, tokens, availability, salePrice };
+const listProductsRaw = listProducts;
+const listProductsMemo = (f, page, per) => memo('l:' + JSON.stringify([f, page, per]), 5 * 60000, () => listProductsRaw(f, page, per));
+module.exports = { listProductsMemo, memo, pricing, cards, fullProduct, reindexProduct, recalcRating, listProducts, facets, buildMenu, tokens, availability, salePrice };
 
 /** Produtos relacionados: ponderados por time/marca/modelo/jogador, mais outras camisas do mesmo craque, sem repetir nomes. */
-async function related(p, limit = 8) {
+async function related(p, limit = 8) { return memo('r:' + p.id + ':' + limit, 30 * 60000, () => relatedRaw(p, limit)); }
+async function relatedRaw(p, limit = 8) {
   const W = "CASE e.type WHEN 'club' THEN 6 WHEN 'national_team' THEN 6 WHEN 'driver' THEN 6 WHEN 'brand' THEN 4 WHEN 'model' THEN 4 WHEN 'department' THEN 3 WHEN 'group' THEN 3 WHEN 'league' THEN 2 WHEN 'color' THEN 1 WHEN 'sport' THEN 1 ELSE 1 END";
   const retro = await q.get("SELECT id FROM entities WHERE slug='retro'");
   const pRetro = retro ? ((await q.get('SELECT 1 x FROM product_entities WHERE product_id=? AND entity_id=?', p.id, retro.id)) ? 1 : 0) : 0;

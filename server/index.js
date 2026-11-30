@@ -106,7 +106,7 @@ async function seo(req) {
       const names = ents.map((e) => e.name);
       title = `${names.slice().reverse().join(' ')} | ${name}`;
       desc = ents[ents.length - 1].description || `Compre ${names.slice().reverse().join(' ')} na ${name}. Pix, parcelamento e enviamos para o mundo todo.`;
-      try { const lp = await cat.listProducts({ entities: p.slice(1).split('/') }, 1, 24); req.seoBody = `<h1>${esc(names.slice().reverse().join(' '))}</h1><p>${esc(desc)}</p><ul>${lp.items.map((it) => `<li><a href="/produto/${esc(it.slug)}">${esc(it.name)}</a></li>`).join('')}</ul>`; } catch { /* sem corpo extra */ }
+      try { const lp = await cat.listProductsMemo({ entities: p.slice(1).split('/') }, 1, 24); req.seoBody = `<h1>${esc(names.slice().reverse().join(' '))}</h1><p>${esc(desc)}</p><ul>${lp.items.map((it) => `<li><a href="/produto/${esc(it.slug)}">${esc(it.name)}</a></li>`).join('')}</ul>`; } catch { /* sem corpo extra */ }
       ld = [{ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: ents.map((e, i) => ({ '@type': 'ListItem', position: i + 1, name: e.name, item: `${b}/${p.slice(1).split('/').slice(0, i + 1).join('/')}` })) }];
     } else req.notFound = true;
   }
@@ -119,7 +119,7 @@ app.get('/img/og.svg', (_req, res) => res.type('image/svg+xml').send('<svg xmlns
 
 app.use(async (req, res, next) => {
   if (req.method !== 'GET' || path.extname(req.path)) return next();
-  res.set('Cache-Control', 'public, s-maxage=30, stale-while-revalidate=300');
+  res.set('Cache-Control', 'public, s-maxage=300, stale-while-revalidate=3600');
   const head = await seo(req);
   if (req.notFound) res.status(404).set('Cache-Control', 'public, s-maxage=30');
   res.type('html').send(template().replace('<!--SEO-->', head).replace('<!--SEOBODY-->', req.seoBody ? `<div class="seo-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap">${req.seoBody}</div>` : ''));

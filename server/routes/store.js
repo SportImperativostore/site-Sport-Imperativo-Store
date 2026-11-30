@@ -16,7 +16,7 @@ r.get('/config', wrap(async (_req, res) => {
   cacheHdr(res);
   res.json({ settings: o, sizes: (await q.all('SELECT name FROM sizes ORDER BY sort,name')).map((x) => x.name) });
 }));
-r.get('/menu', wrap(async (_req, res) => { cacheHdr(res); res.json(await cat.buildMenu()); }));
+r.get('/menu', wrap(async (_req, res) => { cacheHdr(res, 600); res.json(await cat.memo('menu', 15 * 60000, cat.buildMenu)); }));
 
 /** Um produto de cada seção (na ordem dada) + completa com os melhores — vitrine variada em vez de só a categoria mais nova. */
 async function mix(slugs, order, total = 8) {
@@ -39,7 +39,7 @@ function rotateBanners(list) {
 let homeMemo = { t: 0, v: null, p: null };
 r.get('/home', wrap(async (_req, res) => {
   // resultado em memória por 2 min (o servidor reaproveita entre visitas); o sorteio de banners é refeito a cada resposta
-  if (!homeMemo.v || Date.now() - homeMemo.t > 120000) {
+  if (!homeMemo.v || Date.now() - homeMemo.t > 600000) {
     homeMemo.p = homeMemo.p || buildHome().then((v) => { homeMemo = { t: Date.now(), v, p: null }; return v; }, (e) => { homeMemo.p = null; throw e; });
     if (!homeMemo.v) await homeMemo.p; else homeMemo.p.catch(() => {});
   }
@@ -52,7 +52,7 @@ async function buildHome() {
   const [banners, best, offers, news, sports, testimonials] = await Promise.all([
     q.all(`SELECT id,title,subtitle,cta_text,link,image_desktop,image_mobile FROM banners WHERE active=1 AND (starts_at IS NULL OR starts_at='' OR starts_at<=?) AND (ends_at IS NULL OR ends_at='' OR ends_at>=?) ORDER BY sort,id`, now, now),
     mix(['clubes', 'jerseys-nba', 'chuteiras', 'selecoes', 'torcedor', 'jerseys-nfl', 'infantil-futebol', 'f1'], 'p.sold DESC, p.rating_count DESC, p.id DESC').then(cat.cards),
-    cat.listProducts({ sale: true, sort: 'discount' }, 1, 8).then((x) => x.items),
+    cat.listProductsMemo({ sale: true, sort: 'discount' }, 1, 8).then((x) => x.items),
     mix(['clubes', 'chuteiras', 'jerseys-nba', 'selecoes', 'f1', 'retro', 'agasalhos', 'calcoes'], 'p.id DESC').then(cat.cards),
     q.all("SELECT name,slug,logo,banner,description FROM entities WHERE type='sport' AND active=1 ORDER BY sort,name"),
     q.all('SELECT t.*, p.slug product_slug FROM testimonials t LEFT JOIN products p ON p.id=t.product_id WHERE t.active=1 ORDER BY t.sort,t.id LIMIT 24'),
@@ -71,12 +71,12 @@ async function buildHome() {
 r.get('/home/feed', wrap(async (req, res) => {
   const page = Math.min(5, Math.max(1, parseInt(req.query.page, 10) || 1)), per = 24;
   const seed = Math.floor(Date.now() / 86400000) % 997;
-  const rows = await q.all(`SELECT p.* FROM products p WHERE p.active=1
+  const rows = await cat.memo('feed:' + seed + ':' + page, 30 * 60000, () => q.all(`SELECT p.* FROM products p WHERE p.active=1
     AND EXISTS (SELECT 1 FROM product_entities pe JOIN entities e ON e.id=pe.entity_id WHERE pe.product_id=p.id AND e.slug='camisas-de-futebol')
     AND EXISTS (SELECT 1 FROM product_images i WHERE i.product_id=p.id)
     AND p.id IN (SELECT id FROM (SELECT p2.id id FROM products p2 WHERE p2.active=1 AND EXISTS (SELECT 1 FROM product_entities pe2 JOIN entities e2 ON e2.id=pe2.entity_id WHERE pe2.product_id=p2.id AND e2.slug='camisas-de-futebol') AND NOT EXISTS (SELECT 1 FROM product_entities pe3 JOIN entities e3 ON e3.id=pe3.entity_id WHERE pe3.product_id=p2.id AND e3.slug='retro') ORDER BY p2.sold DESC, p2.rating_count DESC, p2.id DESC LIMIT 520) UNION SELECT id FROM (SELECT p2.id id FROM products p2 WHERE p2.active=1 AND EXISTS (SELECT 1 FROM product_entities pe2 JOIN entities e2 ON e2.id=pe2.entity_id WHERE pe2.product_id=p2.id AND e2.slug='camisas-de-futebol') AND EXISTS (SELECT 1 FROM product_entities pe3 JOIN entities e3 ON e3.id=pe3.entity_id WHERE pe3.product_id=p2.id AND e3.slug='retro') ORDER BY p2.sold DESC, p2.rating_count DESC, p2.id DESC LIMIT 180))
-    ORDER BY (((p.id + ?) * 2654435761) % 1000003) LIMIT ? OFFSET ?`, seed, per, (page - 1) * per);
-  cacheHdr(res, 300);
+    ORDER BY (((p.id + ?) * 2654435761) % 1000003) LIMIT ? OFFSET ?`, seed, per, (page - 1) * per));
+  cacheHdr(res, 600);
   res.json({ page, hasMore: rows.length === per && page < 5, items: await cat.cards(rows) });
 }));
 
@@ -94,7 +94,8 @@ function parseFilters(qs) {
 r.get('/products', wrap(async (req, res) => {
   const f = parseFilters(req.query);
   const page = Math.max(1, parseInt(req.query.page, 10) || 1);
-  const [list, facets] = await Promise.all([cat.listProducts(f, page, 24), req.query.facets === '1' ? cat.facets(f) : undefined]);
+  cacheHdr(res, 300);
+  const [list, facets] = await Promise.all([cat.listProductsMemo(f, page, 24), req.query.facets === '1' ? cat.facets(f) : undefined]);
   res.json({ ...list, facets });
 }));
 
@@ -108,6 +109,7 @@ r.get('/catalog', wrap(async (req, res) => {
     if (!e) throw new HttpError(404, 'Página não encontrada.');
     ents.push(e);
   }
+  cacheHdr(res, 300);
   const f = parseFilters(req.query);
   f.entities = [...new Set([...segs, ...f.entities])];
   const page = Math.max(1, parseInt(req.query.page, 10) || 1);
@@ -116,7 +118,7 @@ r.get('/catalog', wrap(async (req, res) => {
   const main = [...ents].sort((x, y) => (RANK[y.type] ?? 1) - (RANK[x.type] ?? 1) || ents.indexOf(y) - ents.indexOf(x))[0];
   const sport = ents.find((e) => e.type === 'sport');
   const [list, facets, children, catTabs] = await Promise.all([
-    cat.listProducts(f, page, 24), cat.facets(f),
+    cat.listProductsMemo(f, page, 24), cat.facets(f),
     q.all(`SELECT e.name,e.slug,e.type,e.logo FROM entity_links l JOIN entities e ON e.id=l.child_id WHERE l.parent_id=? AND e.active=1 ORDER BY l.sort,e.name`, main.id),
     (async () => { // abas: grupos do departamento atual; sem departamento, os departamentos do esporte
       const dept = ents.find((e) => e.type === 'department'), parent = dept || sport;
@@ -153,7 +155,7 @@ r.get('/products/:slug', wrap(async (req, res) => {
     let labels = {}; try { labels = JSON.parse(setting('option_labels', '{}')); } catch { /* sem rótulos */ }
     options = rows.map((r) => ({ slug: r.slug, label: labels[r.id] || r.name, image: r.image, current: r.id === p.id }));
   }
-  cacheHdr(res, 20);
+  cacheHdr(res, 300);
   res.json({ product, feedbacks, reviews, related: await cat.cards(relatedRows), ratingDist: dist, options, crumbPath: sport ? '/' + sport.slug + (club ? '/' + club.slug : '') : '/' });
 }));
 
@@ -165,7 +167,7 @@ r.get('/search/suggest', wrap(async (req, res) => {
   const [entities, list] = await Promise.all([
     q.all(`SELECT e.type,e.name,e.slug,e.logo,(SELECT s.slug FROM entity_links l JOIN entities s ON s.id=l.parent_id WHERE l.child_id=e.id AND s.type='sport' LIMIT 1) sport_slug
       FROM entities e WHERE e.active=1 AND e.type NOT IN ('sport','category') AND (LOWER(e.name) LIKE ? OR e.slug LIKE ?) ORDER BY LENGTH(e.name) LIMIT 6`, `%${n}%`, `%${n.replace(/\s+/g, '-')}%`),
-    cat.listProducts({ q: term, sort: 'relevance' }, 1, 6),
+    cat.listProductsMemo({ q: term, sort: 'relevance' }, 1, 6),
   ]);
   res.json({ entities, products: list.items });
 }));
