@@ -1,0 +1,2329 @@
+{
+ "defs": [],
+ "cdn": {
+  "dir": "cdn/img/p",
+  "url": "https://raw.githubusercontent.com/SportImperativostore/site-Sport-Imperativo-Store/SHA/cdn/img/p"
+ },
+ "products": [
+  {
+   "id": "264983604",
+   "name": "Corta-Vento Arsenal 2026/27 Azul Marinho",
+   "price": 41900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG",
+    "3XG"
+   ],
+   "tags": "agasalho jaqueta corta-vento arsenal",
+   "ents": [
+    "futebol",
+    "agasalhos",
+    "jaquetas-e-conjuntos-de-agasalho",
+    "arsenal",
+    "agasalhos-de-clubes"
+   ],
+   "customizable": 0,
+   "custom_price": null,
+   "guide": "Torcedor",
+   "shape": "jersey"
+  },
+  {
+   "id": "264983617",
+   "name": "Corta-Vento Bayern de Munique 2026/27 Vermelha",
+   "price": 41900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG",
+    "3XG"
+   ],
+   "tags": "agasalho jaqueta corta-vento bayern de munique",
+   "ents": [
+    "futebol",
+    "agasalhos",
+    "jaquetas-e-conjuntos-de-agasalho",
+    "bayern-de-munique",
+    "agasalhos-de-clubes"
+   ],
+   "customizable": 0,
+   "custom_price": null,
+   "guide": "Torcedor",
+   "shape": "jersey"
+  },
+  {
+   "id": "264983625",
+   "name": "Corta-Vento Bayern de Munique 2026/27 Branca",
+   "price": 41900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "agasalho jaqueta corta-vento bayern de munique",
+   "ents": [
+    "futebol",
+    "agasalhos",
+    "jaquetas-e-conjuntos-de-agasalho",
+    "bayern-de-munique",
+    "agasalhos-de-clubes"
+   ],
+   "customizable": 0,
+   "custom_price": null,
+   "guide": "Torcedor",
+   "shape": "jersey"
+  },
+  {
+   "id": "264983646",
+   "name": "Corta-Vento Boca Juniors 2026/27 Azul",
+   "price": 41900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG",
+    "3XG"
+   ],
+   "tags": "agasalho jaqueta corta-vento boca juniors",
+   "ents": [
+    "futebol",
+    "agasalhos",
+    "jaquetas-e-conjuntos-de-agasalho",
+    "boca-juniors",
+    "agasalhos-de-clubes"
+   ],
+   "customizable": 0,
+   "custom_price": null,
+   "guide": "Torcedor",
+   "shape": "jersey"
+  },
+  {
+   "id": "264983659",
+   "name": "Corta-Vento Boca Juniors 2026/27 Branca Edição Especial",
+   "price": 41900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "agasalho jaqueta corta-vento boca juniors",
+   "ents": [
+    "futebol",
+    "agasalhos",
+    "jaquetas-e-conjuntos-de-agasalho",
+    "boca-juniors",
+    "agasalhos-de-clubes"
+   ],
+   "customizable": 0,
+   "custom_price": null,
+   "guide": "Torcedor",
+   "shape": "jersey"
+  },
+  {
+   "id": "264983670",
+   "name": "Corta-Vento Chelsea 2026/27 Preta e Azul",
+   "price": 41900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG",
+    "3XG"
+   ],
+   "tags": "agasalho jaqueta corta-vento chelsea",
+   "ents": [
+    "futebol",
+    "agasalhos",
+    "jaquetas-e-conjuntos-de-agasalho",
+    "chelsea",
+    "agasalhos-de-clubes"
+   ],
+   "customizable": 0,
+   "custom_price": null,
+   "guide": "Torcedor",
+   "shape": "jersey"
+  },
+  {
+   "id": "264983684",
+   "name": "Corta-Vento América 2026/27 Amarela Edição Especial",
+   "price": 41900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "agasalho jaqueta corta-vento america",
+   "ents": [
+    "futebol",
+    "agasalhos",
+    "jaquetas-e-conjuntos-de-agasalho",
+    "america",
+    "agasalhos-de-clubes"
+   ],
+   "customizable": 0,
+   "custom_price": null,
+   "guide": "Torcedor",
+   "shape": "jersey"
+  },
+  {
+   "id": "264983696",
+   "name": "Corta-Vento América 2026/27 Preta",
+   "price": 41900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG",
+    "3XG"
+   ],
+   "tags": "agasalho jaqueta corta-vento america",
+   "ents": [
+    "futebol",
+    "agasalhos",
+    "jaquetas-e-conjuntos-de-agasalho",
+    "america",
+    "agasalhos-de-clubes"
+   ],
+   "customizable": 0,
+   "custom_price": null,
+   "guide": "Torcedor",
+   "shape": "jersey"
+  },
+  {
+   "id": "264983708",
+   "name": "Corta-Vento Colo-Colo 2026/27 Preta",
+   "price": 41900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "agasalho jaqueta corta-vento colo colo",
+   "ents": [
+    "futebol",
+    "agasalhos",
+    "jaquetas-e-conjuntos-de-agasalho",
+    "colo-colo",
+    "agasalhos-de-clubes"
+   ],
+   "customizable": 0,
+   "custom_price": null,
+   "guide": "Torcedor",
+   "shape": "jersey"
+  },
+  {
+   "id": "264983730",
+   "name": "Corta-Vento Como 1907 2026/27 Branca",
+   "price": 41900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "agasalho jaqueta corta-vento como",
+   "ents": [
+    "futebol",
+    "agasalhos",
+    "jaquetas-e-conjuntos-de-agasalho",
+    "como",
+    "agasalhos-de-clubes"
+   ],
+   "customizable": 0,
+   "custom_price": null,
+   "guide": "Torcedor",
+   "shape": "jersey"
+  },
+  {
+   "id": "264983746",
+   "name": "Corta-Vento Inglaterra Preta Vintage",
+   "price": 41900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG",
+    "3XG"
+   ],
+   "tags": "agasalho jaqueta corta-vento inglaterra",
+   "ents": [
+    "futebol",
+    "agasalhos",
+    "jaquetas-e-conjuntos-de-agasalho",
+    "selecao-inglaterra",
+    "selecoes"
+   ],
+   "customizable": 0,
+   "custom_price": null,
+   "guide": "Torcedor",
+   "shape": "jersey"
+  },
+  {
+   "id": "264983757",
+   "name": "Corta-Vento Alemanha 2007/08 Preta",
+   "price": 41900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG",
+    "3XG"
+   ],
+   "tags": "agasalho jaqueta corta-vento alemanha",
+   "ents": [
+    "futebol",
+    "agasalhos",
+    "jaquetas-e-conjuntos-de-agasalho",
+    "selecao-alemanha",
+    "selecoes"
+   ],
+   "customizable": 0,
+   "custom_price": null,
+   "guide": "Torcedor",
+   "shape": "jersey"
+  },
+  {
+   "id": "264983810",
+   "name": "Corta-Vento Manchester United Vermelha AIG",
+   "price": 41900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG",
+    "3XG"
+   ],
+   "tags": "agasalho jaqueta corta-vento manchester united",
+   "ents": [
+    "futebol",
+    "agasalhos",
+    "jaquetas-e-conjuntos-de-agasalho",
+    "manchester-united",
+    "agasalhos-de-clubes"
+   ],
+   "customizable": 0,
+   "custom_price": null,
+   "guide": "Torcedor",
+   "shape": "jersey"
+  },
+  {
+   "id": "264983815",
+   "name": "Corta-Vento Manchester United 2026/27 Vermelha Edição Especial",
+   "price": 41900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG",
+    "3XG"
+   ],
+   "tags": "agasalho jaqueta corta-vento manchester united",
+   "ents": [
+    "futebol",
+    "agasalhos",
+    "jaquetas-e-conjuntos-de-agasalho",
+    "manchester-united",
+    "agasalhos-de-clubes"
+   ],
+   "customizable": 0,
+   "custom_price": null,
+   "guide": "Torcedor",
+   "shape": "jersey"
+  },
+  {
+   "id": "264983820",
+   "name": "Corta-Vento Newcastle 2026/27 Branca Edição Especial",
+   "price": 41900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "agasalho jaqueta corta-vento newcastle united",
+   "ents": [
+    "futebol",
+    "agasalhos",
+    "jaquetas-e-conjuntos-de-agasalho",
+    "newcastle-united",
+    "agasalhos-de-clubes"
+   ],
+   "customizable": 0,
+   "custom_price": null,
+   "guide": "Torcedor",
+   "shape": "jersey"
+  },
+  {
+   "id": "264983840",
+   "name": "Corta-Vento Real Madrid 1998/99 Azul Marinho",
+   "price": 41900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "agasalho jaqueta corta-vento real madrid",
+   "ents": [
+    "futebol",
+    "agasalhos",
+    "jaquetas-e-conjuntos-de-agasalho",
+    "real-madrid",
+    "agasalhos-de-clubes"
+   ],
+   "customizable": 0,
+   "custom_price": null,
+   "guide": "Torcedor",
+   "shape": "jersey"
+  },
+  {
+   "id": "264983855",
+   "name": "Corta-Vento River Plate 2026/27 Vermelha",
+   "price": 41900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "agasalho jaqueta corta-vento river plate",
+   "ents": [
+    "futebol",
+    "agasalhos",
+    "jaquetas-e-conjuntos-de-agasalho",
+    "river-plate",
+    "agasalhos-de-clubes"
+   ],
+   "customizable": 0,
+   "custom_price": null,
+   "guide": "Torcedor",
+   "shape": "jersey"
+  },
+  {
+   "id": "264983870",
+   "name": "Corta-Vento River Plate 2026/27 Branca Edição Especial",
+   "price": 41900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "agasalho jaqueta corta-vento river plate",
+   "ents": [
+    "futebol",
+    "agasalhos",
+    "jaquetas-e-conjuntos-de-agasalho",
+    "river-plate",
+    "agasalhos-de-clubes"
+   ],
+   "customizable": 0,
+   "custom_price": null,
+   "guide": "Torcedor",
+   "shape": "jersey"
+  },
+  {
+   "id": "264983884",
+   "name": "Corta-Vento Universidad de Chile 2026/27 Azul",
+   "price": 41900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "agasalho jaqueta corta-vento universidad de chile",
+   "ents": [
+    "futebol",
+    "agasalhos",
+    "jaquetas-e-conjuntos-de-agasalho",
+    "universidad-de-chile",
+    "agasalhos-de-clubes"
+   ],
+   "customizable": 0,
+   "custom_price": null,
+   "guide": "Torcedor",
+   "shape": "jersey"
+  },
+  {
+   "id": "264984713",
+   "name": "Camisa Atlético Mineiro 2008 Centenário Preta Manga Longa Retro",
+   "price": 25000,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "camisa camiseta jersey retro manga longa atletico mineiro",
+   "ents": [
+    "futebol",
+    "retro",
+    "brasileirao",
+    "atletico-mineiro",
+    "clubes",
+    "camisas-de-futebol"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey"
+  },
+  {
+   "id": "264872937",
+   "name": "Kit Infantil Barcelona 2026/27 Dragão Verde",
+   "price": 19900,
+   "sizes": [
+    "14",
+    "16",
+    "18"
+   ],
+   "tags": "camisa camiseta jersey infantil kit barcelona",
+   "ents": [
+    "futebol",
+    "infantil",
+    "conjuntos",
+    "conjuntos-infantis",
+    "infantil-futebol",
+    "la-liga",
+    "barcelona",
+    "clubes"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Infantil",
+   "shape": "jersey"
+  },
+  {
+   "id": "264872953",
+   "name": "Kit Infantil Barcelona 2026/27 Dragão Rosa",
+   "price": 19900,
+   "sizes": [
+    "14",
+    "16",
+    "18"
+   ],
+   "tags": "camisa camiseta jersey infantil kit barcelona",
+   "ents": [
+    "futebol",
+    "infantil",
+    "conjuntos",
+    "conjuntos-infantis",
+    "infantil-futebol",
+    "la-liga",
+    "barcelona",
+    "clubes"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Infantil",
+   "shape": "jersey"
+  },
+  {
+   "id": "264872960",
+   "name": "Kit Infantil Barcelona 2026/27 Dragão Vermelho",
+   "price": 19900,
+   "sizes": [
+    "14",
+    "16",
+    "18"
+   ],
+   "tags": "camisa camiseta jersey infantil kit barcelona",
+   "ents": [
+    "futebol",
+    "infantil",
+    "conjuntos",
+    "conjuntos-infantis",
+    "infantil-futebol",
+    "la-liga",
+    "barcelona",
+    "clubes"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Infantil",
+   "shape": "jersey"
+  },
+  {
+   "id": "264872969",
+   "name": "Kit Infantil Barcelona 2027/28 Away",
+   "price": 19900,
+   "sizes": [
+    "14",
+    "16",
+    "18"
+   ],
+   "tags": "camisa camiseta jersey infantil kit barcelona",
+   "ents": [
+    "futebol",
+    "infantil",
+    "conjuntos",
+    "conjuntos-infantis",
+    "infantil-futebol",
+    "la-liga",
+    "barcelona",
+    "clubes"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Infantil",
+   "shape": "jersey"
+  },
+  {
+   "id": "264872979",
+   "name": "Kit Infantil Barcelona 2027/28 Home",
+   "price": 19900,
+   "sizes": [
+    "14",
+    "16",
+    "18"
+   ],
+   "tags": "camisa camiseta jersey infantil kit barcelona",
+   "ents": [
+    "futebol",
+    "infantil",
+    "conjuntos",
+    "conjuntos-infantis",
+    "infantil-futebol",
+    "la-liga",
+    "barcelona",
+    "clubes"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Infantil",
+   "shape": "jersey"
+  },
+  {
+   "id": "264872988",
+   "name": "Kit Infantil Barcelona x Golf Wang 2026/27 Home",
+   "price": 19900,
+   "sizes": [
+    "14",
+    "16",
+    "18"
+   ],
+   "tags": "camisa camiseta jersey infantil kit barcelona",
+   "ents": [
+    "futebol",
+    "infantil",
+    "conjuntos",
+    "conjuntos-infantis",
+    "infantil-futebol",
+    "la-liga",
+    "barcelona",
+    "clubes"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Infantil",
+   "shape": "jersey"
+  },
+  {
+   "id": "264873540",
+   "name": "Jaqueta Beisebol Real Madrid 2026/27 Branca",
+   "price": 41900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "agasalho jaqueta beisebol real madrid",
+   "ents": [
+    "futebol",
+    "agasalhos",
+    "jaquetas-e-conjuntos-de-agasalho",
+    "real-madrid",
+    "agasalhos-de-clubes"
+   ],
+   "customizable": 0,
+   "custom_price": null,
+   "guide": "Torcedor",
+   "shape": "jersey"
+  },
+  {
+   "id": "264873552",
+   "name": "Camisa Real Madrid 2027/28 Home",
+   "price": 18900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG",
+    "3XG",
+    "4XG"
+   ],
+   "tags": "camisa camiseta jersey torcedor real madrid",
+   "ents": [
+    "futebol",
+    "torcedor",
+    "la-liga",
+    "real-madrid",
+    "clubes",
+    "camisas-de-futebol"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey"
+  },
+  {
+   "id": "264873562",
+   "name": "Camisa Real Madrid 2027/28 Third",
+   "price": 18900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG",
+    "3XG",
+    "4XG"
+   ],
+   "tags": "camisa camiseta jersey torcedor real madrid",
+   "ents": [
+    "futebol",
+    "torcedor",
+    "la-liga",
+    "real-madrid",
+    "clubes",
+    "camisas-de-futebol"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey"
+  },
+  {
+   "id": "264984728",
+   "name": "Camisa Atlético Mineiro 2008 Centenário Listrada Manga Longa Retro",
+   "price": 25000,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "camisa camiseta jersey retro manga longa atletico mineiro",
+   "ents": [
+    "futebol",
+    "retro",
+    "brasileirao",
+    "atletico-mineiro",
+    "clubes",
+    "camisas-de-futebol"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey"
+  },
+  {
+   "id": "264984747",
+   "name": "Camisa Remo 1999/00 Home Retro",
+   "price": 22900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "camisa camiseta jersey retro remo",
+   "ents": [
+    "futebol",
+    "retro",
+    "brasileirao",
+    "remo",
+    "clubes",
+    "camisas-de-futebol"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey"
+  },
+  {
+   "id": "264984763",
+   "name": "Camisa Corinthians 2009 Away Retro",
+   "price": 22900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "camisa camiseta jersey retro corinthians",
+   "ents": [
+    "futebol",
+    "retro",
+    "brasileirao",
+    "corinthians",
+    "clubes",
+    "camisas-de-futebol"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey"
+  },
+  {
+   "id": "264984779",
+   "name": "Camisa Flamengo 2002/03 Goleiro Cinza Manga Longa Retro",
+   "price": 25000,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "camisa camiseta jersey retro manga longa flamengo",
+   "ents": [
+    "futebol",
+    "retro",
+    "brasileirao",
+    "flamengo",
+    "clubes",
+    "camisas-de-futebol"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey"
+  },
+  {
+   "id": "264984788",
+   "name": "Camisa Flamengo 1987 Away Retro",
+   "price": 22900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "camisa camiseta jersey retro flamengo",
+   "ents": [
+    "futebol",
+    "retro",
+    "brasileirao",
+    "flamengo",
+    "clubes",
+    "camisas-de-futebol"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey"
+  },
+  {
+   "id": "264984810",
+   "name": "Camisa Corinthians 1999 Preta Listrada Retro",
+   "price": 22900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "camisa camiseta jersey retro corinthians",
+   "ents": [
+    "futebol",
+    "retro",
+    "brasileirao",
+    "corinthians",
+    "clubes",
+    "camisas-de-futebol"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey"
+  },
+  {
+   "id": "264984824",
+   "name": "Camisa Corinthians 2002 Preta Retro",
+   "price": 22900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "camisa camiseta jersey retro corinthians",
+   "ents": [
+    "futebol",
+    "retro",
+    "brasileirao",
+    "corinthians",
+    "clubes",
+    "camisas-de-futebol"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey"
+  },
+  {
+   "id": "264984907",
+   "name": "Camisa Grêmio 1995/96 Away Retro",
+   "price": 22900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "camisa camiseta jersey retro gremio",
+   "ents": [
+    "futebol",
+    "retro",
+    "brasileirao",
+    "gremio",
+    "clubes",
+    "camisas-de-futebol"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey"
+  },
+  {
+   "id": "264984916",
+   "name": "Camisa Grêmio 1995/96 Home Retro",
+   "price": 22900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "camisa camiseta jersey retro gremio",
+   "ents": [
+    "futebol",
+    "retro",
+    "brasileirao",
+    "gremio",
+    "clubes",
+    "camisas-de-futebol"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey"
+  },
+  {
+   "id": "264984923",
+   "name": "Camisa Internacional 2006 Away Manga Longa Retro",
+   "price": 25000,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "camisa camiseta jersey retro manga longa internacional",
+   "ents": [
+    "futebol",
+    "retro",
+    "brasileirao",
+    "internacional",
+    "clubes",
+    "camisas-de-futebol"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey"
+  },
+  {
+   "id": "264984943",
+   "name": "Camisa Internacional 2006 Away Retro",
+   "price": 22900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "camisa camiseta jersey retro internacional",
+   "ents": [
+    "futebol",
+    "retro",
+    "brasileirao",
+    "internacional",
+    "clubes",
+    "camisas-de-futebol"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey"
+  },
+  {
+   "id": "264984951",
+   "name": "Camisa Internacional Away Branca e Dourada Manga Longa Retro",
+   "price": 25000,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "camisa camiseta jersey retro manga longa internacional",
+   "ents": [
+    "futebol",
+    "retro",
+    "brasileirao",
+    "internacional",
+    "clubes",
+    "camisas-de-futebol"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey"
+  },
+  {
+   "id": "264984966",
+   "name": "Camisa Internacional 2006 Away Assinatura Manga Longa Retro",
+   "price": 25000,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "camisa camiseta jersey retro manga longa internacional",
+   "ents": [
+    "futebol",
+    "retro",
+    "brasileirao",
+    "internacional",
+    "clubes",
+    "camisas-de-futebol"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey"
+  },
+  {
+   "id": "264984982",
+   "name": "Camisa Internacional 2006 Away Assinatura Retro",
+   "price": 22900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "camisa camiseta jersey retro internacional",
+   "ents": [
+    "futebol",
+    "retro",
+    "brasileirao",
+    "internacional",
+    "clubes",
+    "camisas-de-futebol"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey"
+  },
+  {
+   "id": "264984994",
+   "name": "Camisa Internacional 2006 Home Retro",
+   "price": 22900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "camisa camiseta jersey retro internacional",
+   "ents": [
+    "futebol",
+    "retro",
+    "brasileirao",
+    "internacional",
+    "clubes",
+    "camisas-de-futebol"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey"
+  },
+  {
+   "id": "264985005",
+   "name": "Camisa Palmeiras 2026/27 Third com Patrocinadores",
+   "price": 18900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG",
+    "3XG",
+    "4XG"
+   ],
+   "tags": "camisa camiseta jersey torcedor palmeiras",
+   "ents": [
+    "futebol",
+    "torcedor",
+    "brasileirao",
+    "palmeiras",
+    "clubes",
+    "camisas-de-futebol"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey"
+  },
+  {
+   "id": "264985018",
+   "name": "Camisa Santos 2026/27 Third com Patrocinadores",
+   "price": 18900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG",
+    "3XG",
+    "4XG"
+   ],
+   "tags": "camisa camiseta jersey torcedor santos",
+   "ents": [
+    "futebol",
+    "torcedor",
+    "brasileirao",
+    "santos",
+    "clubes",
+    "camisas-de-futebol"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey"
+  },
+  {
+   "id": "264985066",
+   "name": "Camisa Vasco da Gama 2026/27 Third com Patrocinadores",
+   "price": 18900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG",
+    "3XG",
+    "4XG"
+   ],
+   "tags": "camisa camiseta jersey torcedor vasco da gama",
+   "ents": [
+    "futebol",
+    "torcedor",
+    "brasileirao",
+    "vasco-da-gama",
+    "clubes",
+    "camisas-de-futebol"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey"
+  },
+  {
+   "id": "264873153",
+   "name": "Camisa Flamengo 2026/27 Preta e Laranja Edição Especial Player Version",
+   "price": 22900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "camisa camiseta jersey jogador player version flamengo",
+   "ents": [
+    "futebol",
+    "torcedor",
+    "brasileirao",
+    "flamengo",
+    "clubes",
+    "camisas-de-futebol"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Jogador",
+   "shape": "jersey"
+  },
+  {
+   "id": "265844751",
+   "name": "Camisa NBA All-Star 1993 #23 Michael Jordan Azul",
+   "price": 26500,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "nba basquete regata",
+   "ents": [
+    "nba",
+    "jerseys-nba",
+    "jogadores-nba",
+    "edicoes-especiais-nba",
+    "retro"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey"
+  },
+  {
+   "id": "265843622",
+   "name": "Camisa NBA All-Star 2025 #1 Wembanyama Vermelha",
+   "price": 26500,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "nba basquete regata",
+   "ents": [
+    "nba",
+    "jerseys-nba",
+    "jogadores-nba",
+    "edicoes-especiais-nba"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey"
+  },
+  {
+   "id": "265820960",
+   "name": "Camisa NBA All-Star #35 Durant Azul",
+   "price": 26500,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "nba basquete regata",
+   "ents": [
+    "nba",
+    "jerseys-nba",
+    "jogadores-nba",
+    "edicoes-especiais-nba"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey"
+  },
+  {
+   "id": "265820933",
+   "name": "Camisa NBA All-Star #34 Antetokounmpo Vermelha",
+   "price": 26500,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "nba basquete regata",
+   "ents": [
+    "nba",
+    "jerseys-nba",
+    "jogadores-nba",
+    "edicoes-especiais-nba"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey"
+  },
+  {
+   "id": "265844760",
+   "name": "Camisa NBA Portland Trail Blazers City Edition #00 Henderson Preta",
+   "price": 26500,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "nba basquete regata portland trail blazers",
+   "ents": [
+    "nba",
+    "jerseys-nba",
+    "jogadores-nba",
+    "nba-portland-trail-blazers"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey"
+  },
+  {
+   "id": "265826007",
+   "name": "Camisa NBA Portland Trail Blazers 2024/25 Classic Edition #0 Lillard Preta",
+   "price": 26500,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "nba basquete regata portland trail blazers",
+   "ents": [
+    "nba",
+    "jerseys-nba",
+    "jogadores-nba",
+    "nba-portland-trail-blazers"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey"
+  },
+  {
+   "id": "265825993",
+   "name": "Camisa NBA Portland Trail Blazers 2024/25 City Edition #16 Yang Vermelha",
+   "price": 26500,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "nba basquete regata portland trail blazers",
+   "ents": [
+    "nba",
+    "jerseys-nba",
+    "jogadores-nba",
+    "nba-portland-trail-blazers"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey"
+  },
+  {
+   "id": "265825980",
+   "name": "Camisa NBA Portland Trail Blazers 2024/25 Association Edition #16 Yang Branca",
+   "price": 26500,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "nba basquete regata portland trail blazers",
+   "ents": [
+    "nba",
+    "jerseys-nba",
+    "jogadores-nba",
+    "nba-portland-trail-blazers"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey"
+  },
+  {
+   "id": "265822870",
+   "name": "Camisa NBA Portland Trail Blazers 2024/25 Icon Edition #16 Yang Preta",
+   "price": 26500,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "nba basquete regata portland trail blazers",
+   "ents": [
+    "nba",
+    "jerseys-nba",
+    "jogadores-nba",
+    "nba-portland-trail-blazers"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey"
+  },
+  {
+   "id": "265821316",
+   "name": "Camisa NBA Portland Trail Blazers 2023/24 City Edition #0 Lillard Preta",
+   "price": 26500,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "nba basquete regata portland trail blazers",
+   "ents": [
+    "nba",
+    "jerseys-nba",
+    "jogadores-nba",
+    "nba-portland-trail-blazers"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey"
+  },
+  {
+   "id": "265819174",
+   "name": "Camisa NBA Portland Trail Blazers 2022/23 Icon Edition #0 Lillard Preta",
+   "price": 26500,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "nba basquete regata portland trail blazers",
+   "ents": [
+    "nba",
+    "jerseys-nba",
+    "jogadores-nba",
+    "nba-portland-trail-blazers"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey"
+  },
+  {
+   "id": "265844867",
+   "name": "Regata Basquete Shohoku Slam Dunk #11 Vermelha",
+   "price": 26500,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "basquete regata shohoku slam dunk anime",
+   "ents": [
+    "nba",
+    "jerseys-nba",
+    "edicoes-especiais-nba"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey"
+  },
+  {
+   "id": "265844858",
+   "name": "Regata Basquete Shohoku Slam Dunk #10 Branca",
+   "price": 26500,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "basquete regata shohoku slam dunk anime",
+   "ents": [
+    "nba",
+    "jerseys-nba",
+    "edicoes-especiais-nba"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey"
+  },
+  {
+   "id": "265844847",
+   "name": "Regata Basquete Shohoku Slam Dunk #14 Vermelha",
+   "price": 26500,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "basquete regata shohoku slam dunk anime",
+   "ents": [
+    "nba",
+    "jerseys-nba",
+    "edicoes-especiais-nba"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey"
+  },
+  {
+   "id": "265844828",
+   "name": "Regata Basquete Shohoku Slam Dunk #4 Vermelha",
+   "price": 26500,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "basquete regata shohoku slam dunk anime",
+   "ents": [
+    "nba",
+    "jerseys-nba",
+    "edicoes-especiais-nba"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey"
+  },
+  {
+   "id": "265844819",
+   "name": "Regata Basquete Shohoku Slam Dunk #4 Branca",
+   "price": 26500,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "basquete regata shohoku slam dunk anime",
+   "ents": [
+    "nba",
+    "jerseys-nba",
+    "edicoes-especiais-nba"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey"
+  },
+  {
+   "id": "265844806",
+   "name": "Regata Basquete Shohoku Slam Dunk #7 Vermelha",
+   "price": 26500,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "basquete regata shohoku slam dunk anime",
+   "ents": [
+    "nba",
+    "jerseys-nba",
+    "edicoes-especiais-nba"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey"
+  },
+  {
+   "id": "265844792",
+   "name": "Regata Basquete Shohoku Slam Dunk #10 Vermelha",
+   "price": 26500,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "basquete regata shohoku slam dunk anime",
+   "ents": [
+    "nba",
+    "jerseys-nba",
+    "edicoes-especiais-nba"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey"
+  },
+  {
+   "id": "265844773",
+   "name": "Regata Basquete Shohoku Slam Dunk #14 Branca",
+   "price": 26500,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "basquete regata shohoku slam dunk anime",
+   "ents": [
+    "nba",
+    "jerseys-nba",
+    "edicoes-especiais-nba"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey"
+  },
+  {
+   "id": "265813660",
+   "name": "Regata Basquete Shohoku Slam Dunk #7 Branca",
+   "price": 26500,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "basquete regata shohoku slam dunk anime",
+   "ents": [
+    "nba",
+    "jerseys-nba",
+    "edicoes-especiais-nba"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey"
+  },
+  {
+   "id": "265813634",
+   "name": "Regata Basquete Shohoku Slam Dunk #11 Branca",
+   "price": 26500,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "basquete regata shohoku slam dunk anime",
+   "ents": [
+    "nba",
+    "jerseys-nba",
+    "edicoes-especiais-nba"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey"
+  },
+  {
+   "id": "265844940",
+   "name": "Camisa NBA Seleção dos Estados Unidos 1992 #9 Michael Jordan Azul",
+   "price": 26500,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "nba basquete regata",
+   "ents": [
+    "nba",
+    "jerseys-nba",
+    "jogadores-nba",
+    "edicoes-especiais-nba",
+    "retro"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey"
+  },
+  {
+   "id": "265844923",
+   "name": "Camisa NBA Seleção dos Estados Unidos 2024 Olímpica #6 James Azul",
+   "price": 26500,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "nba basquete regata",
+   "ents": [
+    "nba",
+    "jerseys-nba",
+    "jogadores-nba",
+    "edicoes-especiais-nba"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey"
+  },
+  {
+   "id": "265478626",
+   "name": "Kit Infantil Cadiz CF 2026/27 Home",
+   "price": 19900,
+   "sizes": [
+    "14",
+    "16",
+    "18"
+   ],
+   "tags": "camisa camiseta jersey infantil kit cadiz cf",
+   "ents": [
+    "futebol",
+    "infantil",
+    "conjuntos",
+    "conjuntos-infantis",
+    "infantil-futebol",
+    "la-liga",
+    "cadiz-cf",
+    "clubes"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Infantil",
+   "shape": "jersey"
+  },
+  {
+   "id": "265478679",
+   "name": "Kit Infantil Alaves 2026/27 Home",
+   "price": 19900,
+   "sizes": [
+    "14",
+    "16",
+    "18"
+   ],
+   "tags": "camisa camiseta jersey infantil kit alaves",
+   "ents": [
+    "futebol",
+    "infantil",
+    "conjuntos",
+    "conjuntos-infantis",
+    "infantil-futebol",
+    "la-liga",
+    "alaves",
+    "clubes"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Infantil",
+   "shape": "jersey"
+  },
+  {
+   "id": "265478749",
+   "name": "Conjunto de Treino Oviedo 2026/27 Azul",
+   "price": 41900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG",
+    "3XG"
+   ],
+   "tags": "conjunto treino agasalho oviedo",
+   "ents": [
+    "futebol",
+    "conjuntos",
+    "conjuntos-adultos",
+    "oviedo"
+   ],
+   "customizable": 0,
+   "custom_price": null,
+   "guide": "Torcedor",
+   "shape": "jersey"
+  },
+  {
+   "id": "265478796",
+   "name": "Camisa Real Madrid 2024/25 Roxa Edição Especial",
+   "price": 18900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "camisa camiseta jersey torcedor real madrid",
+   "ents": [
+    "futebol",
+    "torcedor",
+    "la-liga",
+    "real-madrid",
+    "clubes",
+    "camisas-de-futebol"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey"
+  },
+  {
+   "id": "265478806",
+   "name": "Jaqueta Beisebol Real Madrid 2026/27 Preta",
+   "price": 41900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "agasalho jaqueta beisebol real madrid",
+   "ents": [
+    "futebol",
+    "agasalhos",
+    "jaquetas-e-conjuntos-de-agasalho",
+    "real-madrid",
+    "agasalhos-de-clubes"
+   ],
+   "customizable": 0,
+   "custom_price": null,
+   "guide": "Torcedor",
+   "shape": "jersey"
+  },
+  {
+   "id": "265478814",
+   "name": "Conjunto de Treino Real Zaragoza 2026/27 Azul Marinho",
+   "price": 41900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "conjunto treino agasalho zaragoza",
+   "ents": [
+    "futebol",
+    "conjuntos",
+    "conjuntos-adultos",
+    "zaragoza"
+   ],
+   "customizable": 0,
+   "custom_price": null,
+   "guide": "Torcedor",
+   "shape": "jersey"
+  },
+  {
+   "id": "265478874",
+   "name": "Conjunto de Treino Sevilla 2026/27 Branco e Vermelho",
+   "price": 41900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "conjunto treino agasalho sevilla",
+   "ents": [
+    "futebol",
+    "conjuntos",
+    "conjuntos-adultos",
+    "sevilla"
+   ],
+   "customizable": 0,
+   "custom_price": null,
+   "guide": "Torcedor",
+   "shape": "jersey"
+  },
+  {
+   "id": "265478886",
+   "name": "Kit Infantil Sevilla 2026/27 Branco Edição Campeão",
+   "price": 19900,
+   "sizes": [
+    "14",
+    "16",
+    "18"
+   ],
+   "tags": "camisa camiseta jersey infantil kit sevilla",
+   "ents": [
+    "futebol",
+    "infantil",
+    "conjuntos",
+    "conjuntos-infantis",
+    "infantil-futebol",
+    "la-liga",
+    "sevilla",
+    "clubes"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Infantil",
+   "shape": "jersey"
+  },
+  {
+   "id": "265478897",
+   "name": "Corta-Vento Sevilla 1995/96 Azul Marinho",
+   "price": 41900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "agasalho jaqueta corta-vento sevilla",
+   "ents": [
+    "futebol",
+    "agasalhos",
+    "jaquetas-e-conjuntos-de-agasalho",
+    "sevilla",
+    "agasalhos-de-clubes"
+   ],
+   "customizable": 0,
+   "custom_price": null,
+   "guide": "Torcedor",
+   "shape": "jersey"
+  },
+  {
+   "id": "265478978",
+   "name": "Corta-Vento Barcelona 2003/04 Bege",
+   "price": 41900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "agasalho jaqueta corta-vento barcelona",
+   "ents": [
+    "futebol",
+    "agasalhos",
+    "jaquetas-e-conjuntos-de-agasalho",
+    "barcelona",
+    "agasalhos-de-clubes"
+   ],
+   "customizable": 0,
+   "custom_price": null,
+   "guide": "Torcedor",
+   "shape": "jersey"
+  },
+  {
+   "id": "265478986",
+   "name": "Corta-Vento Barcelona 1899 Azul e Preta",
+   "price": 41900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "agasalho jaqueta corta-vento barcelona",
+   "ents": [
+    "futebol",
+    "agasalhos",
+    "jaquetas-e-conjuntos-de-agasalho",
+    "barcelona",
+    "agasalhos-de-clubes"
+   ],
+   "customizable": 0,
+   "custom_price": null,
+   "guide": "Torcedor",
+   "shape": "jersey"
+  },
+  {
+   "id": "265479005",
+   "name": "Corta-Vento Barcelona 1899 Azul Marinho",
+   "price": 41900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "agasalho jaqueta corta-vento barcelona",
+   "ents": [
+    "futebol",
+    "agasalhos",
+    "jaquetas-e-conjuntos-de-agasalho",
+    "barcelona",
+    "agasalhos-de-clubes"
+   ],
+   "customizable": 0,
+   "custom_price": null,
+   "guide": "Torcedor",
+   "shape": "jersey"
+  },
+  {
+   "id": "265479115",
+   "name": "Corta-Vento Real Madrid 2013/14 Branca",
+   "price": 41900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG",
+    "3XG",
+    "4XG"
+   ],
+   "tags": "agasalho jaqueta corta-vento real madrid",
+   "ents": [
+    "futebol",
+    "agasalhos",
+    "jaquetas-e-conjuntos-de-agasalho",
+    "real-madrid",
+    "agasalhos-de-clubes"
+   ],
+   "customizable": 0,
+   "custom_price": null,
+   "guide": "Torcedor",
+   "shape": "jersey"
+  },
+  {
+   "id": "265479131",
+   "name": "Moletom Real Madrid Preto e Dourado",
+   "price": 41900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG",
+    "3XG"
+   ],
+   "tags": "agasalho jaqueta moletom real madrid",
+   "ents": [
+    "futebol",
+    "agasalhos",
+    "jaquetas-e-conjuntos-de-agasalho",
+    "real-madrid",
+    "agasalhos-de-clubes"
+   ],
+   "customizable": 0,
+   "custom_price": null,
+   "guide": "Torcedor",
+   "shape": "jersey"
+  },
+  {
+   "id": "265680708",
+   "name": "Camisa Palmeiras 2026/27 Verde Escuro Edição Campeão",
+   "price": 18900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG",
+    "3XG",
+    "4XG"
+   ],
+   "tags": "camisa camiseta jersey torcedor palmeiras",
+   "ents": [
+    "futebol",
+    "torcedor",
+    "brasileirao",
+    "palmeiras",
+    "clubes",
+    "camisas-de-futebol"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey"
+  },
+  {
+   "id": "265680436",
+   "name": "Camisa Palmeiras 2026/27 Home Edição Campeão",
+   "price": 18900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG",
+    "3XG",
+    "4XG"
+   ],
+   "tags": "camisa camiseta jersey torcedor palmeiras",
+   "ents": [
+    "futebol",
+    "torcedor",
+    "brasileirao",
+    "palmeiras",
+    "clubes",
+    "camisas-de-futebol"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey"
+  },
+  {
+   "id": "265613022",
+   "name": "Camisa São Paulo 2026/27 Preta Jason Edição Especial Player Version",
+   "price": 22900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG",
+    "3XG"
+   ],
+   "tags": "camisa camiseta jersey jogador player version sao paulo",
+   "ents": [
+    "futebol",
+    "torcedor",
+    "brasileirao",
+    "sao-paulo",
+    "clubes",
+    "camisas-de-futebol"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Jogador",
+   "shape": "jersey"
+  },
+  {
+   "id": "265613026",
+   "name": "Camisa São Paulo 2026/27 Branca Jason Edição Especial Player Version",
+   "price": 22900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG",
+    "3XG"
+   ],
+   "tags": "camisa camiseta jersey jogador player version sao paulo",
+   "ents": [
+    "futebol",
+    "torcedor",
+    "brasileirao",
+    "sao-paulo",
+    "clubes",
+    "camisas-de-futebol"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Jogador",
+   "shape": "jersey"
+  },
+  {
+   "id": "265478609",
+   "name": "Camisa Bahia 2012/13 Away Retro",
+   "price": 22900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "camisa camiseta jersey retro bahia",
+   "ents": [
+    "futebol",
+    "retro",
+    "brasileirao",
+    "bahia",
+    "clubes",
+    "camisas-de-futebol"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey"
+  },
+  {
+   "id": "265478673",
+   "name": "Camisa Corinthians 2026/27 Third Feminina",
+   "price": 17900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "camisa camiseta jersey torcedor feminina corinthians",
+   "ents": [
+    "futebol",
+    "feminina",
+    "brasileirao",
+    "corinthians",
+    "clubes",
+    "camisas-de-futebol"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Feminina",
+   "shape": "jersey"
+  },
+  {
+   "id": "265478682",
+   "name": "Camisa Flamengo 2026/27 Preta Edição Especial Feminina",
+   "price": 17900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "camisa camiseta jersey torcedor feminina flamengo",
+   "ents": [
+    "futebol",
+    "feminina",
+    "brasileirao",
+    "flamengo",
+    "clubes",
+    "camisas-de-futebol"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Feminina",
+   "shape": "jersey"
+  },
+  {
+   "id": "265478757",
+   "name": "Camisa Palmeiras 2026/27 Vermelha 113 Anos Edição Especial",
+   "price": 18900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG",
+    "3XG",
+    "4XG"
+   ],
+   "tags": "camisa camiseta jersey torcedor palmeiras",
+   "ents": [
+    "futebol",
+    "torcedor",
+    "brasileirao",
+    "palmeiras",
+    "clubes",
+    "camisas-de-futebol"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey"
+  },
+  {
+   "id": "265478857",
+   "name": "Camisa São Paulo 2026/27 Preta Edição Especial",
+   "price": 18900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG",
+    "3XG",
+    "4XG"
+   ],
+   "tags": "camisa camiseta jersey torcedor sao paulo",
+   "ents": [
+    "futebol",
+    "torcedor",
+    "brasileirao",
+    "sao-paulo",
+    "clubes",
+    "camisas-de-futebol"
+   ],
+   "customizable": 1,
+   "custom_price": 6000,
+   "guide": "Torcedor",
+   "shape": "jersey"
+  },
+  {
+   "id": "265479018",
+   "name": "Corta-Vento Flamengo Bege",
+   "price": 41900,
+   "sizes": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "2XG"
+   ],
+   "tags": "agasalho jaqueta corta-vento flamengo",
+   "ents": [
+    "futebol",
+    "agasalhos",
+    "jaquetas-e-conjuntos-de-agasalho",
+    "flamengo",
+    "agasalhos-de-clubes"
+   ],
+   "customizable": 0,
+   "custom_price": null,
+   "guide": "Torcedor",
+   "shape": "jersey"
+  }
+ ]
+}
