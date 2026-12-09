@@ -270,10 +270,13 @@ async function ensureEntity(type, name, slug, extra = {}) {
     }
     // variantes: o Drive manda quando o nome do arquivo muda; se não mudou, mantém o estoque local (as vendas já baixaram)
     const vs = await q.all('SELECT size,stock FROM variants WHERE product_id=?', pid);
+    // camisa que tinha saído (estoque zerado pelo próprio script) e voltou ao fornecedor: repõe o estoque, salvo se foi vendida
+    const revived = vs.length > 0 && vs.every((v) => v.stock <= 0)
+      && !(await q.get("SELECT 1 x FROM order_items i JOIN orders o ON o.id=i.order_id WHERE i.product_id=? AND o.status<>'cancelled' LIMIT 1", pid));
     for (const sz of sizesNow) {
       const cur = vs.find((v) => v.size === sz);
       if (!cur) await q.run('INSERT INTO variants(product_id,size,stock) VALUES(?,?,?)', pid, sz, want(sz));
-      else if (!(sz in before) || (before[sz] || 0) !== (it.stock[sz] || 0)) await q.run('UPDATE variants SET stock=? WHERE product_id=? AND size=?', want(sz), pid, sz);
+      else if (revived || !(sz in before) || (before[sz] || 0) !== (it.stock[sz] || 0)) await q.run('UPDATE variants SET stock=? WHERE product_id=? AND size=?', want(sz), pid, sz);
     }
     for (const v of vs) if (!sizesNow.includes(v.size)) await q.run('UPDATE variants SET stock=0 WHERE product_id=? AND size=?', pid, v.size);
     await q.run('UPDATE products SET stock=(SELECT COALESCE(SUM(stock),0) FROM variants WHERE product_id=?) WHERE id=?', pid, pid);
@@ -282,9 +285,10 @@ async function ensureEntity(type, name, slug, extra = {}) {
   }
   // 5) registro por arquivo + remoção do que saiu do Drive (só nas fontes lidas por completo)
   const seen = new Set();
+  const live = new Set(canon.map((c) => c.productId));   // produtos confirmados nesta leitura: nunca desativar por causa de um anúncio repetido/antigo
   for (const it of items) {
     seen.add(it.id);
-    if (it.state === 'soldout') { const pv = old.get(it.id); if (pv && pv.product_id) { await q.run('UPDATE products SET active=0, stock=0 WHERE id=?', pv.product_id); await q.run('UPDATE variants SET stock=0 WHERE product_id=?', pv.product_id); report.removed++; } }
+    if (it.state === 'soldout') { const pv = old.get(it.id); if (pv && pv.product_id && !live.has(pv.product_id)) { await q.run('UPDATE products SET active=0, stock=0 WHERE id=?', pv.product_id); await q.run('UPDATE variants SET stock=0 WHERE product_id=?', pv.product_id); report.removed++; } }
     const pid = it.state === 'active' ? it.productId : it.state === 'dup' ? (it.dupOf.productId || null) : null;
     await q.run(`INSERT INTO pe_sync(file_id,source,path,name,sizes,category,hash,color,product_id,state,note,last_seen) VALUES(?,?,?,?,?,?,?,?,?,?,?,datetime('now'))
       ON CONFLICT(file_id) DO UPDATE SET source=excluded.source,path=excluded.path,name=excluded.name,sizes=excluded.sizes,category=excluded.category,hash=COALESCE(excluded.hash,pe_sync.hash),color=COALESCE(excluded.color,pe_sync.color),product_id=excluded.product_id,state=excluded.state,note=excluded.note,last_seen=excluded.last_seen`,
@@ -294,7 +298,16 @@ async function ensureEntity(type, name, slug, extra = {}) {
   const gone = (await q.all("SELECT file_id,product_id,source FROM pe_sync WHERE state IN ('active','dup','review')")).filter((r) => !seen.has(r.file_id) && okSources.includes(r.source));
   if (!LIMIT) for (const g of gone) {
     await q.run("UPDATE pe_sync SET state='gone' WHERE file_id=?", g.file_id);
-    if (g.product_id) { await q.run('UPDATE products SET active=0, stock=0 WHERE id=?', g.product_id); await q.run('UPDATE variants SET stock=0 WHERE product_id=?', g.product_id); report.removed++; }
+    if (g.product_id && !live.has(g.product_id)) { await q.run('UPDATE products SET active=0, stock=0 WHERE id=?', g.product_id); await q.run('UPDATE variants SET stock=0 WHERE product_id=?', g.product_id); report.removed++; }
+  }
+  // 5b) sobras: produto PE ativo que não corresponde a nenhum item desta leitura (virou repetido, foi para revisão etc.).
+  // Só nas fontes lidas por completo; se forem muitas de uma vez (leitura estranha), não mexe e avisa no relatório.
+  if (!LIMIT) {
+    const okSup = new Set(okSources.map((k2) => supIds[k2]));
+    const actives = await q.all("SELECT id,supplier_id FROM products WHERE sku LIKE 'PE-%' AND active=1");
+    const stale = actives.filter((p) => !live.has(p.id) && okSup.has(Number(p.supplier_id)));
+    if (stale.length > actives.length * 0.2) report.staleSkipped = stale.length;
+    else for (const p of stale) { await q.run('UPDATE products SET active=0, stock=0 WHERE id=?', p.id); await q.run('UPDATE variants SET stock=0 WHERE product_id=?', p.id); report.removed++; }
   }
   // 6) a aba só aparece no menu quando há produto
   const n = (await q.get("SELECT COUNT(*) n FROM products WHERE sku LIKE 'PE-%' AND active=1")).n; report.products = n; report.enabled = !!ON;
