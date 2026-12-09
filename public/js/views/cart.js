@@ -7,7 +7,8 @@ export const saveCtx = () => { try { localStorage.setItem(KEY, JSON.stringify(cc
 
 export function summaryHtml(c, { showCoupon = true } = {}) {
   return `<div class="sum"><div><span>Subtotal</span><span>${brl(c.subtotal)}</span></div>
-    ${c.discount ? `<div class="disc"><span>Desconto${(c.coupons || []).length ? ' (' + c.coupons.map((k) => e(k.code)).join(' + ') + ')' : ''}</span><span>-${brl(c.discount)}</span></div>` : ''}
+    ${c.promo && c.promo.discount ? `<div class="disc"><span>🎁 Compre 2, Leve 3 (${c.promo.free} grátis)</span><span>-${brl(c.promo.discount)}</span></div>` : ''}
+    ${c.discount - ((c.promo && c.promo.discount) || 0) > 0 ? `<div class="disc"><span>Desconto${(c.coupons || []).length ? ' (' + c.coupons.map((k) => e(k.code)).join(' + ') + ')' : ''}</span><span>-${brl(c.discount - ((c.promo && c.promo.discount) || 0))}</span></div>` : ''}
     <div><span>Frete</span><span>${c.needCep || c.shippingError ? 'a calcular' : c.shipping ? brl(c.shipping) : '<b style="color:var(--ok)">GRÁTIS</b>'}</span></div>
     <div class="tot"><span>Total</span><span>${brl(c.total)}</span></div>
     <div class="pix" style="text-align:right">${brl(c.pixTotal)} no Pix (${c.pixPct}% off)</div>
@@ -50,6 +51,7 @@ export default async function cart() {
     <aside class="sticky"><div class="panel"><h3>Resumo do pedido</h3>
       <div class="coupon"><input id="coupon" placeholder="Cupom de desconto" value="" maxlength="30"><button class="btn sm" id="apply">${(c.coupons || []).length ? 'TROCAR' : 'APLICAR'}</button></div>
       ${(c.coupons || []).map((k) => `<div class="alert ok" style="margin:0 0 8px">Cupom <b>${e(k.code)}</b> aplicado. <a href="#" data-rmc="${e(k.code)}" style="color:var(--bad)">remover</a></div>`).join('')}
+      ${c.promo && c.promo.missing ? '<div class="alert ok" style="margin:0 0 8px">🎁 Adicione mais <b>1 camisa</b> e a mais barata das três sai de graça!</div>' : ''}
       ${summaryHtml(c)}
       ${c.hasImport ? `<div class="alert warn" style="font-size:13px">Seu pedido contém produto(s) importado(s). Prazos e eventuais tributos serão exibidos novamente antes do pagamento.</div>` : ''}
       <a class="btn block" href="/checkout" style="margin-top:12px">FINALIZAR COMPRA</a>
@@ -63,7 +65,7 @@ export default async function cart() {
       if (t.closest('#cart-wa')) {
         const s = state.config.settings, num = String(s.whatsapp || '5511917765409').replace(/\D/g, '');
         const lines = c.lines.map((l) => `• ${l.name}${l.size ? ' — Tam. ' + l.size : ''} — ${l.qty}x${l.custom && (l.custom.name || l.custom.number) ? ' — Personalização: ' + (l.custom.name || '') + ' ' + (l.custom.number || '') : ''}${l.custom && l.custom.patch ? ' — Patch: ' + l.custom.patch : ''}${l.custom && l.custom.sponsor ? ' — Patrocinador: ' + l.custom.sponsor : ''}`);
-        const msg = ['Olá! Quero finalizar meu pedido:', ...lines, c.coupons && c.coupons.length ? 'Cupom: ' + c.coupons.map((k) => k.code).join(', ') : '', 'Total: ' + brl(c.total) + ' (Pix: ' + brl(c.pixTotal) + ')'].filter(Boolean).join('\n');
+        const msg = ['Olá! Quero finalizar meu pedido:', ...lines, c.coupons && c.coupons.length ? 'Cupom: ' + c.coupons.map((k) => k.code).join(', ') : '', c.promo && c.promo.discount ? 'Promoção Compre 2, Leve 3: -' + brl(c.promo.discount) : '', 'Total: ' + brl(c.total) + ' (Pix: ' + brl(c.pixTotal) + ')'].filter(Boolean).join('\n');
         track('whatsapp_buy'); window.open('https://wa.me/' + (num.startsWith('55') ? num : '55' + num) + '?text=' + encodeURIComponent(msg), '_blank', 'noopener'); return;
       }
       if (t.closest('#calc')) { const v = $('#cep').value.replace(/\D/g, ''); if (v.length !== 8) return toast('CEP inválido.', { err: true }); cctx.cep = v; saveCtx(); return draw(); }

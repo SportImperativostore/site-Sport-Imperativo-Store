@@ -2,6 +2,7 @@ const { q, setting } = require('../db');
 const { pricing } = require('./catalog');
 const { HttpError, onlyDigits } = require('./util');
 const superfrete = require('./superfrete');
+const { buy2get1 } = require('./promo');
 
 /* ---------- FRETE ----------
  * quoteStock() é o ponto único para trocar a estimativa por uma API real (Melhor Envio, Correios, Frenet…).
@@ -173,7 +174,9 @@ async function priceCart({ items, cep, method, coupon, userId, email, cpf }) {
   // Regra da loja: UM cupom por pedido, e cada pessoa só pode usar cada cupom uma vez.
   const codes = [...new Set(String(coupon || '').toUpperCase().split(/[\s,;+]+/).filter(Boolean))];
   if (codes.length > 1) throw new HttpError(400, 'Use apenas um cupom por pedido.');
-  const coups = []; let merch = 0, freeShip = false, shipping = shippingRaw;
+  const promo = await buy2get1(lines, parseFloat(setting('pix_pct', '5')));
+  if (promo.discount && codes.length) throw new HttpError(400, 'Cupom não soma com a promoção Compre 2, Leve 3.');
+  const coups = []; let merch = promo.discount, freeShip = false, shipping = shippingRaw;
   for (const code of codes) {
     const c = await checkCoupon(code, lines, { userId, email, cpf });
     coups.push(c);
@@ -185,11 +188,11 @@ async function priceCart({ items, cep, method, coupon, userId, email, cpf }) {
   const discount = merch + (freeShip ? shippingRaw : 0);
   const total = subtotal - merch + shipping;
   const pixPct = parseFloat(setting('pix_pct', '5'));
-  const pixTotal = Math.max(0, Math.round(total - (lines.reduce((a, l) => a + l.lineCents, 0) - lines.reduce((a, l) => a + l.pixLineCents, 0))));
+  const pixTotal = Math.max(0, Math.round(total - (lines.reduce((a, l) => a + l.lineCents, 0) - lines.reduce((a, l) => a + l.pixLineCents, 0)) + promo.pixAdjust));
   const maxInst = parseInt(setting('max_installments', '12'), 10), minInst = parseInt(setting('min_installment_cents', '3000'), 10);
   return {
     lines, subtotal, discount, coupons: coups, shipping, shippingRaw, total, pixTotal, pixPct, shippingError,
-    installments: { n: Math.max(1, Math.min(maxInst, Math.floor(total / minInst))), max: maxInst }, groups, coupon: coup, needCep, warnings,
+    installments: { n: Math.max(1, Math.min(maxInst, Math.floor(total / minInst))), max: maxInst }, groups, coupon: coup, needCep, warnings, promo,
     hasImport: importLines.length > 0, hasStock: stockLines.length > 0,
   };
 }
