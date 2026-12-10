@@ -192,8 +192,8 @@ const NOTIFY_UNTIL = Date.parse('2026-11-27T03:00:00Z');
 function notifyFab() {
   if (Date.now() >= NOTIFY_UNTIL) {
     const m = $('#topbar-msg'); const BF_END = Date.parse('2026-11-30T03:00:00Z');
-    const LEVE3 = Date.now() >= Date.parse('2026-12-09T03:00:00Z') && Date.now() < Date.parse('2026-12-10T03:00:00Z');   // mesmas datas de server/lib/promo.js
-    if (m && !(state.config.settings.payments_notice || '').trim()) m.textContent = LEVE3 ? '🎁 SÓ HOJE: COMPRE 2, LEVE 3 nas camisas de futebol sob encomenda • a mais barata sai de graça' : Date.now() < BF_END ? '🖤 BLACK FRIDAY: R$ 40 OFF em todos os produtos • torcedor R$ 149 • retrô R$ 189 • Frete grátis nos importados • Pix 5% OFF' : '🛒 Frete grátis nos importados • Pix com 5% OFF • até 12x no cartão';
+    const FLASH = Date.now() >= Date.parse('2026-12-10T03:00:00Z') && Date.now() < Date.parse('2026-12-11T03:00:00Z');   // promoção relâmpago de 10/12
+    if (m && !(state.config.settings.payments_notice || '').trim()) m.textContent = FLASH ? '⚡ PROMOÇÃO RELÂMPAGO ATÉ 23H59: camisa torcedor R$ 129 • jogador e retrô R$ 159' : Date.now() < BF_END ? '🖤 BLACK FRIDAY: R$ 40 OFF em todos os produtos • torcedor R$ 149 • retrô R$ 189 • Frete grátis nos importados • Pix 5% OFF' : '🛒 Frete grátis nos importados • Pix com 5% OFF • até 12x no cartão';
     return;
   }
   const f = document.createElement('button'); f.type = 'button'; f.className = 'notify-fab'; f.dataset.action = 'notify-open'; f.setAttribute('aria-label', 'Me avise quando a Black Friday começar'); f.innerHTML = '🔔 <span>Me avise da Black</span>';
