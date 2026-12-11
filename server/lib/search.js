@@ -64,6 +64,8 @@ A(['eua', 'usa', 'estados unidos'], 'eua', 'usa');
 A(['alnassr', 'al nassr', 'nassr'], 'al nassr');
 A(['alhilal', 'al hilal', 'hilal'], 'al hilal');
 A(['intermiami', 'inter miami', 'miami cf'], 'inter miami');
+A(['manchester united'], 'man united');
+A(['manchester city'], 'man city');
 // jogadores → times/seleções onde são vendidos
 A(['cr7', 'cristiano', 'ronaldo', 'cristiano ronaldo', 'siu'], 'portugal', 'al nassr', 'cristiano ronaldo');
 A(['messi', 'lionel messi', 'leo messi'], 'argentina', 'inter miami', 'messi', 'barcelona');

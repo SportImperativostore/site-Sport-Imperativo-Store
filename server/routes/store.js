@@ -1,6 +1,7 @@
 const express = require('express');
 const { q, allSettings, setting } = require('../db');
 const cat = require('../lib/catalog');
+const { ALIASES } = require('../lib/search');
 const { priceCart } = require('../lib/cart');
 const art = require('../lib/art');
 const { wrap, HttpError, norm, onlyDigits } = require('../lib/util');
@@ -163,10 +164,14 @@ r.get('/search/suggest', wrap(async (req, res) => {
   const term = String(req.query.q || '').slice(0, 60);
   const ts = cat.tokens(term);
   if (!ts.length || term.length < 2) return res.json({ entities: [], products: [] });
-  const n = norm(term);
+  const n = norm(term).trim();
+  const names = [n, ...(ALIASES[n] || []).map((a) => a.join(' '))];
   const [entities, list] = await Promise.all([
+    // só times/ligas/marcas que têm produto (sem os grupos internos "pe-"), os com mais produtos primeiro
     q.all(`SELECT e.type,e.name,e.slug,e.logo,(SELECT s.slug FROM entity_links l JOIN entities s ON s.id=l.parent_id WHERE l.child_id=e.id AND s.type='sport' LIMIT 1) sport_slug
-      FROM entities e WHERE e.active=1 AND e.type NOT IN ('sport','category') AND (LOWER(e.name) LIKE ? OR e.slug LIKE ?) ORDER BY LENGTH(e.name) LIMIT 6`, `%${n}%`, `%${n.replace(/\s+/g, '-')}%`),
+      FROM entities e JOIN product_entities pe ON pe.entity_id=e.id JOIN products p ON p.id=pe.product_id AND p.active=1
+      WHERE e.active=1 AND e.type NOT IN ('sport','category') AND e.slug NOT LIKE 'pe-%' AND (${names.map(() => 'LOWER(e.name) LIKE ? OR e.slug LIKE ?').join(' OR ')})
+      GROUP BY e.id ORDER BY COUNT(*) DESC LIMIT 6`, ...names.flatMap((x) => [`%${x}%`, `%${x.replace(/\s+/g, '-')}%`])),
     cat.listProductsMemo({ q: term, sort: 'relevance' }, 1, 6),
   ]);
   res.json({ entities, products: list.items });
