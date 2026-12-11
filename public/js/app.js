@@ -193,7 +193,7 @@ function notifyFab() {
   if (Date.now() >= NOTIFY_UNTIL) {
     const m = $('#topbar-msg'); const BF_END = Date.parse('2026-11-30T03:00:00Z');
     const NATAL = Date.now() >= Date.parse('2026-12-11T03:00:00Z') && Date.now() < Date.parse('2026-12-14T03:00:00Z');   // Natal pronta entrega, até 13/12 23h59
-    if (m && !(state.config.settings.payments_notice || '').trim()) m.textContent = NATAL ? '🎄 NATAL PRONTA ENTREGA até domingo: camisa atual R$ 189 • retrô R$ 229 • enquanto durar o estoque' : Date.now() < BF_END ? '🖤 BLACK FRIDAY: R$ 40 OFF em todos os produtos • torcedor R$ 149 • retrô R$ 189 • Frete grátis nos importados • Pix 5% OFF' : '🛒 Frete grátis nos importados • Pix com 5% OFF • até 12x no cartão';
+    if (m && !(state.config.settings.payments_notice || '').trim()) m.textContent = NATAL ? '🎄 NATAL PRONTA ENTREGA até domingo: camisa atual R$ 189 • jogador e retrô R$ 229 • enquanto durar o estoque' : Date.now() < BF_END ? '🖤 BLACK FRIDAY: R$ 40 OFF em todos os produtos • torcedor R$ 149 • retrô R$ 189 • Frete grátis nos importados • Pix 5% OFF' : '🛒 Frete grátis nos importados • Pix com 5% OFF • até 12x no cartão';
     return;
   }
   const f = document.createElement('button'); f.type = 'button'; f.className = 'notify-fab'; f.dataset.action = 'notify-open'; f.setAttribute('aria-label', 'Me avise quando a Black Friday começar'); f.innerHTML = '🔔 <span>Me avise da Black</span>';
