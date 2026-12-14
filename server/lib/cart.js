@@ -2,7 +2,7 @@ const { q, setting } = require('../db');
 const { pricing } = require('./catalog');
 const { HttpError, onlyDigits } = require('./util');
 const superfrete = require('./superfrete');
-const { buy2get1 } = require('./promo');
+const { buy2get1, persFree } = require('./promo');
 
 /* ---------- FRETE ----------
  * quoteStock() é o ponto único para trocar a estimativa por uma API real (Melhor Envio, Correios, Frenet…).
@@ -93,7 +93,7 @@ async function priceCart({ items, cep, method, coupon, userId, email, cpf }) {
       const name = String(it.custom.name || '').toUpperCase().replace(/[^A-Z0-9 .'\-ÁÀÂÃÉÊÍÓÔÕÚÇ]/gi, '').slice(0, 14);
       const number = String(it.custom.number || '').replace(/\D/g, '').slice(0, 2);
       custom = { name, number, patch, sponsor };
-      persLine = name || number ? (p.custom_price_cents ?? persCents) : 0;
+      persLine = (name || number) && !persFree() ? (p.custom_price_cents ?? persCents) : 0;
       customCents = persLine + (patch ? Math.min(6, patch.split(/[,;/+]/).map((x) => x.trim()).filter(Boolean).length || 1) * patchCents : 0) + (sponsor ? sponsorCents : 0);
     }
     // Tamanhos acima de 2XG (3XG, 4XG, 5XG...) têm acréscimo por peça (padrão R$ 15,00; chave size_extra_cents).

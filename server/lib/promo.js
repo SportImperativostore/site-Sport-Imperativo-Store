@@ -26,4 +26,9 @@ async function buy2get1(lines, pixPct, now = Date.now()) {
     missing: units.length % 3 === 2 ? 1 : 0,
   };
 }
-module.exports = { buy2get1, START, END };
+/* Personalização (nome e número) grátis: só em 14/12, horário de Brasília. Patch e patrocinador continuam pagos. */
+const PERS_START = Date.parse('2026-12-14T00:00:00-03:00');
+const PERS_END = Date.parse('2026-12-15T00:00:00-03:00');
+const persFree = (now = Date.now()) => now >= PERS_START && now < PERS_END;
+
+module.exports = { buy2get1, START, END, persFree };
