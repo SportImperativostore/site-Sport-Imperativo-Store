@@ -141,7 +141,7 @@ section.block{padding:44px 0 6px}
 .mainimg .zoom{position:absolute;inset:0;background-repeat:no-repeat;background-size:230%;opacity:0;transition:opacity .15s;pointer-events:none;display:none}
 /* zoom ao passar o mouse só em PC (no celular o :hover "gruda" após o toque e ampliava a foto sozinha) */
 @media (hover:hover) and (pointer:fine){.mainimg .zoom{display:block}.mainimg:hover .zoom{opacity:1}}
-.mainimg{-webkit-tap-highlight-color:transparent}
+.mainimg{-webkit-tap-highlight-color:transparent;touch-action:pan-y}.mainimg img{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
 body.lb-open{overflow:hidden}
 .lb{position:fixed;inset:0;z-index:100000;background:rgba(8,12,20,.94);display:flex;align-items:center;justify-content:center;animation:lbin .15s}
 @keyframes lbin{from{opacity:0}to{opacity:1}}

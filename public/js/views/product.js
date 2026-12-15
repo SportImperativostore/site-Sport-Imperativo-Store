@@ -73,9 +73,10 @@ export default async function product({ params }) {
   $('.thumbs').addEventListener('click', (ev) => { const b = ev.target.closest('[data-m]'); if (!b) return; $$('.thumbs button').forEach((x) => x.classList.toggle('on', x === b)); main.innerHTML = mediaView(media[+b.dataset.m]); });
   main.addEventListener('mousemove', (ev) => { const z = $('.zoom', main); if (!z) return; const r = main.getBoundingClientRect(); z.style.backgroundPosition = `${((ev.clientX - r.left) / r.width) * 100}% ${((ev.clientY - r.top) / r.height) * 100}%`; });
   /* lightbox com zoom: pinça/duplo toque/arrastar (celular), roda do mouse (PC), setas e deslize para trocar de foto */
-  const lightbox = (start) => {
+  const lightbox = (start, z0) => {
     const urls = media.filter((m) => m.t === 'img').map((m) => m.url); if (!urls.length) return;
     let i = Math.max(0, Math.min(start, urls.length - 1)), s = 1, tx = 0, ty = 0;
+    const noGest = (ev) => ev.preventDefault(); document.addEventListener('gesturestart', noGest); document.addEventListener('gesturechange', noGest);
     const ov = document.createElement('div'); ov.className = 'lb'; ov.setAttribute('role', 'dialog'); ov.setAttribute('aria-label', 'Foto ampliada');
     ov.innerHTML = `<button class="lb-x" aria-label="Fechar">${icon.x}</button><div class="lb-n"></div><div class="lb-st"><img alt="${e(p.name)}" draggable="false"></div>${urls.length > 1 ? '<button class="lb-a lb-p" aria-label="Anterior">‹</button><button class="lb-a lb-nx" aria-label="Próxima">›</button>' : ''}<div class="lb-h">Toque duas vezes ou use pinça para ampliar</div>`;
     document.body.appendChild(ov); document.body.classList.add('lb-open');
@@ -83,7 +84,7 @@ export default async function product({ params }) {
     const clamp = () => { const r = st.getBoundingClientRect(), w = im.offsetWidth * s, h = im.offsetHeight * s, mx = Math.max(0, (w - r.width) / 2), my = Math.max(0, (h - r.height) / 2); tx = Math.max(-mx, Math.min(mx, tx)); ty = Math.max(-my, Math.min(my, ty)); };
     const apply = () => { if (s <= 1) { s = 1; tx = ty = 0; } clamp(); im.style.transform = `translate(${tx}px,${ty}px) scale(${s})`; ov.classList.toggle('zoomed', s > 1); };
     const show = (k) => { i = (k + urls.length) % urls.length; s = 1; tx = ty = 0; im.src = urls[i]; cnt.textContent = urls.length > 1 ? `${i + 1} / ${urls.length}` : ''; apply(); };
-    const close = () => { ov.remove(); document.body.classList.remove('lb-open'); document.removeEventListener('keydown', key); };
+    const close = () => { ov.remove(); document.body.classList.remove('lb-open'); document.removeEventListener('keydown', key); document.removeEventListener('gesturestart', noGest); document.removeEventListener('gesturechange', noGest); };
     const key = (ev) => { if (ev.key === 'Escape') close(); else if (ev.key === 'ArrowLeft' && s === 1) show(i - 1); else if (ev.key === 'ArrowRight' && s === 1) show(i + 1); };
     document.addEventListener('keydown', key);
     $('.lb-x', ov).onclick = close; const pv = $('.lb-p', ov), nx = $('.lb-nx', ov); if (pv) { pv.onclick = () => show(i - 1); nx.onclick = () => show(i + 1); }
@@ -106,8 +107,13 @@ export default async function product({ params }) {
     st.addEventListener('pointerup', up); st.addEventListener('pointercancel', (ev) => pts.delete(ev.pointerId));
     st.addEventListener('wheel', (ev) => { ev.preventDefault(); zoomAt(s * (ev.deltaY < 0 ? 1.2 : 1 / 1.2), ev.clientX, ev.clientY); }, { passive: false });
     ov.addEventListener('click', (ev) => { if (ev.target === ov || ev.target === st) { if (s === 1 && !moved) close(); } });
-    show(i);
+    show(i); if (z0) { s = z0; apply(); }
   };
+  /* pinça sobre a foto: em vez de ampliar a página inteira, abre a foto em tela cheia já com zoom */
+  { const act = new Set(); const openZoom = () => { const img = $('img', main); if (!img || $('.lb')) return; const cur = media.filter((m) => m.t === 'img').findIndex((m) => m.url === img.getAttribute('src')); lightbox(Math.max(0, cur), 2); };
+    main.addEventListener('pointerdown', (ev) => { if (ev.pointerType !== 'touch') return; act.add(ev.pointerId); if (act.size === 2) openZoom(); });
+    const off = (ev) => act.delete(ev.pointerId); main.addEventListener('pointerup', off); main.addEventListener('pointercancel', off);
+    main.addEventListener('gesturestart', (ev) => ev.preventDefault()); }
   main.addEventListener('click', () => { const img = $('img', main); if (!img) return; const cur = media.filter((m) => m.t === 'img').findIndex((m) => img.src.endsWith(m.url) || m.url === img.getAttribute('src')); lightbox(Math.max(0, cur)); });
   $('#sizes') && $('#sizes').addEventListener('click', (ev) => { const b = ev.target.closest('.size'); if (!b || b.disabled) return; $$('#sizes .size').forEach((x) => x.classList.toggle('on', x === b)); sel.size = b.dataset.size; $('#size-sel').textContent = '• ' + sel.size; $('#size-err').hidden = true;
     const big = /^[3-9]XG$/i.test(sel.size) ? BIG : 0; const pe = $('.pbox .price'), px = $('.pbox .pix b');   // preço exibido acompanha o acréscimo do tamanho
