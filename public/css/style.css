@@ -138,7 +138,23 @@ section.block{padding:44px 0 6px}
 .thumbs{display:flex;flex-direction:column;gap:8px}.thumbs button{border:2px solid var(--line);border-radius:10px;overflow:hidden;aspect-ratio:1;background:var(--bg)}.thumbs button.on{border-color:var(--blue)}.thumbs img{width:100%;height:100%;object-fit:cover}
 .mainimg{position:relative;border-radius:var(--r);overflow:hidden;background:var(--bg);aspect-ratio:1/1.04;cursor:zoom-in}
 .mainimg img,.mainimg video,.mainimg iframe{width:100%;height:100%;object-fit:cover;border:0}
-.mainimg .zoom{position:absolute;inset:0;background-repeat:no-repeat;background-size:230%;opacity:0;transition:opacity .15s;pointer-events:none}.mainimg:hover .zoom{opacity:1}
+.mainimg .zoom{position:absolute;inset:0;background-repeat:no-repeat;background-size:230%;opacity:0;transition:opacity .15s;pointer-events:none;display:none}
+/* zoom ao passar o mouse só em PC (no celular o :hover "gruda" após o toque e ampliava a foto sozinha) */
+@media (hover:hover) and (pointer:fine){.mainimg .zoom{display:block}.mainimg:hover .zoom{opacity:1}}
+.mainimg{-webkit-tap-highlight-color:transparent}
+body.lb-open{overflow:hidden}
+.lb{position:fixed;inset:0;z-index:100000;background:rgba(8,12,20,.94);display:flex;align-items:center;justify-content:center;animation:lbin .15s}
+@keyframes lbin{from{opacity:0}to{opacity:1}}
+.lb-st{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;overflow:hidden;touch-action:none;user-select:none;-webkit-user-select:none}
+.lb-st img{max-width:100%;max-height:100%;object-fit:contain;transform-origin:center;will-change:transform;-webkit-touch-callout:none}
+.lb.zoomed .lb-st{cursor:grab}.lb:not(.zoomed) .lb-st{cursor:zoom-in}
+.lb-x{position:absolute;top:max(12px,env(safe-area-inset-top));right:12px;z-index:3;width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.16);color:#fff;display:grid;place-items:center}
+.lb-x svg{width:22px;height:22px}
+.lb-n{position:absolute;top:max(22px,calc(env(safe-area-inset-top) + 10px));left:16px;z-index:3;color:#fff;font-weight:700;font-size:14px;background:rgba(255,255,255,.16);padding:4px 12px;border-radius:99px}.lb-n:empty{display:none}
+.lb-a{position:absolute;top:50%;z-index:3;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.16);color:#fff;font-size:30px;line-height:1;display:grid;place-items:center}.lb-p{left:10px}.lb-nx{right:10px}
+.lb.zoomed .lb-a,.lb.zoomed .lb-h{display:none}
+.lb-h{position:absolute;bottom:max(18px,env(safe-area-inset-bottom));left:0;right:0;text-align:center;color:#ffffffb3;font-size:13px;z-index:3;pointer-events:none}
+@media (hover:hover) and (pointer:fine){.lb-h{display:none}}
 .pdp h1{font-size:clamp(22px,3vw,30px);font-weight:900}
 .pdp .row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
 .pbox{background:var(--bg);border-radius:var(--r);padding:16px 18px;margin:14px 0}

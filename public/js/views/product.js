@@ -72,7 +72,43 @@ export default async function product({ params }) {
   const main = $('#mainimg');
   $('.thumbs').addEventListener('click', (ev) => { const b = ev.target.closest('[data-m]'); if (!b) return; $$('.thumbs button').forEach((x) => x.classList.toggle('on', x === b)); main.innerHTML = mediaView(media[+b.dataset.m]); });
   main.addEventListener('mousemove', (ev) => { const z = $('.zoom', main); if (!z) return; const r = main.getBoundingClientRect(); z.style.backgroundPosition = `${((ev.clientX - r.left) / r.width) * 100}% ${((ev.clientY - r.top) / r.height) * 100}%`; });
-  main.addEventListener('click', () => { const img = $('img', main); if (img) modal(`<h3>${e(p.name)} <button class="x" data-action="modal-close">${icon.x}</button></h3><img src="${e(img.src)}" alt="" style="width:100%;border-radius:10px">`); });
+  /* lightbox com zoom: pinça/duplo toque/arrastar (celular), roda do mouse (PC), setas e deslize para trocar de foto */
+  const lightbox = (start) => {
+    const urls = media.filter((m) => m.t === 'img').map((m) => m.url); if (!urls.length) return;
+    let i = Math.max(0, Math.min(start, urls.length - 1)), s = 1, tx = 0, ty = 0;
+    const ov = document.createElement('div'); ov.className = 'lb'; ov.setAttribute('role', 'dialog'); ov.setAttribute('aria-label', 'Foto ampliada');
+    ov.innerHTML = `<button class="lb-x" aria-label="Fechar">${icon.x}</button><div class="lb-n"></div><div class="lb-st"><img alt="${e(p.name)}" draggable="false"></div>${urls.length > 1 ? '<button class="lb-a lb-p" aria-label="Anterior">‹</button><button class="lb-a lb-nx" aria-label="Próxima">›</button>' : ''}<div class="lb-h">Toque duas vezes ou use pinça para ampliar</div>`;
+    document.body.appendChild(ov); document.body.classList.add('lb-open');
+    const im = $('img', ov), st = $('.lb-st', ov), cnt = $('.lb-n', ov);
+    const clamp = () => { const r = st.getBoundingClientRect(), w = im.offsetWidth * s, h = im.offsetHeight * s, mx = Math.max(0, (w - r.width) / 2), my = Math.max(0, (h - r.height) / 2); tx = Math.max(-mx, Math.min(mx, tx)); ty = Math.max(-my, Math.min(my, ty)); };
+    const apply = () => { if (s <= 1) { s = 1; tx = ty = 0; } clamp(); im.style.transform = `translate(${tx}px,${ty}px) scale(${s})`; ov.classList.toggle('zoomed', s > 1); };
+    const show = (k) => { i = (k + urls.length) % urls.length; s = 1; tx = ty = 0; im.src = urls[i]; cnt.textContent = urls.length > 1 ? `${i + 1} / ${urls.length}` : ''; apply(); };
+    const close = () => { ov.remove(); document.body.classList.remove('lb-open'); document.removeEventListener('keydown', key); };
+    const key = (ev) => { if (ev.key === 'Escape') close(); else if (ev.key === 'ArrowLeft' && s === 1) show(i - 1); else if (ev.key === 'ArrowRight' && s === 1) show(i + 1); };
+    document.addEventListener('keydown', key);
+    $('.lb-x', ov).onclick = close; const pv = $('.lb-p', ov), nx = $('.lb-nx', ov); if (pv) { pv.onclick = () => show(i - 1); nx.onclick = () => show(i + 1); }
+    const zoomAt = (ns, cx, cy) => { const r = st.getBoundingClientRect(), ox = cx - (r.left + r.width / 2), oy = cy - (r.top + r.height / 2); const k = ns / s; tx = ox - (ox - tx) * k; ty = oy - (oy - ty) * k; s = Math.max(1, Math.min(5, ns)); apply(); };
+    const pts = new Map(); let d0 = 0, s0 = 1, sx = 0, sy = 0, moved = false, lastTap = 0, tStart = 0;
+    st.addEventListener('pointerdown', (ev) => { st.setPointerCapture(ev.pointerId); pts.set(ev.pointerId, [ev.clientX, ev.clientY]); moved = false; tStart = Date.now(); if (pts.size === 2) { const [a, b] = [...pts.values()]; d0 = Math.hypot(a[0] - b[0], a[1] - b[1]); s0 = s; } sx = ev.clientX; sy = ev.clientY; });
+    st.addEventListener('pointermove', (ev) => {
+      if (!pts.has(ev.pointerId)) return; const prev = pts.get(ev.pointerId); pts.set(ev.pointerId, [ev.clientX, ev.clientY]);
+      if (pts.size === 2) { const [a, b] = [...pts.values()]; zoomAt(s0 * Math.hypot(a[0] - b[0], a[1] - b[1]) / (d0 || 1), (a[0] + b[0]) / 2, (a[1] + b[1]) / 2); moved = true; }
+      else if (s > 1) { tx += ev.clientX - prev[0]; ty += ev.clientY - prev[1]; apply(); if (Math.abs(ev.clientX - sx) + Math.abs(ev.clientY - sy) > 6) moved = true; }
+      else if (Math.abs(ev.clientX - sx) > 6) moved = true;
+    });
+    const up = (ev) => {
+      if (!pts.has(ev.pointerId)) return; const was = pts.size; pts.delete(ev.pointerId); if (was > 1) return;
+      const dx = ev.clientX - sx, dy = ev.clientY - sy;
+      if (s === 1 && urls.length > 1 && Math.abs(dx) > 60 && Math.abs(dx) > Math.abs(dy) * 1.5) { show(i + (dx < 0 ? 1 : -1)); return; }
+      if (s === 1 && dy > 110 && Math.abs(dy) > Math.abs(dx) * 1.5) { close(); return; }
+      if (!moved && Date.now() - tStart < 300) { const now = Date.now(); if (now - lastTap < 320) { lastTap = 0; s > 1 ? (s = 1, apply()) : zoomAt(2.6, ev.clientX, ev.clientY); } else lastTap = now; }
+    };
+    st.addEventListener('pointerup', up); st.addEventListener('pointercancel', (ev) => pts.delete(ev.pointerId));
+    st.addEventListener('wheel', (ev) => { ev.preventDefault(); zoomAt(s * (ev.deltaY < 0 ? 1.2 : 1 / 1.2), ev.clientX, ev.clientY); }, { passive: false });
+    ov.addEventListener('click', (ev) => { if (ev.target === ov || ev.target === st) { if (s === 1 && !moved) close(); } });
+    show(i);
+  };
+  main.addEventListener('click', () => { const img = $('img', main); if (!img) return; const cur = media.filter((m) => m.t === 'img').findIndex((m) => img.src.endsWith(m.url) || m.url === img.getAttribute('src')); lightbox(Math.max(0, cur)); });
   $('#sizes') && $('#sizes').addEventListener('click', (ev) => { const b = ev.target.closest('.size'); if (!b || b.disabled) return; $$('#sizes .size').forEach((x) => x.classList.toggle('on', x === b)); sel.size = b.dataset.size; $('#size-sel').textContent = '• ' + sel.size; $('#size-err').hidden = true;
     const big = /^[3-9]XG$/i.test(sel.size) ? BIG : 0; const pe = $('.pbox .price'), px = $('.pbox .pix b');   // preço exibido acompanha o acréscimo do tamanho
     if (pe) pe.textContent = brl(pr.final + big); if (px) px.textContent = brl(Math.round((pr.final + big) * (1 - pr.pixPct / 100))); });
