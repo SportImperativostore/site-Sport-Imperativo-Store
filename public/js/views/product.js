@@ -71,7 +71,8 @@ export default async function product({ params }) {
   /* ---- interações ---- */
   const main = $('#mainimg');
   $('.thumbs').addEventListener('click', (ev) => { const b = ev.target.closest('[data-m]'); if (!b) return; $$('.thumbs button').forEach((x) => x.classList.toggle('on', x === b)); main.innerHTML = mediaView(media[+b.dataset.m]); });
-  main.addEventListener('mousemove', (ev) => { const z = $('.zoom', main); if (!z) return; const r = main.getBoundingClientRect(); z.style.backgroundPosition = `${((ev.clientX - r.left) / r.width) * 100}% ${((ev.clientY - r.top) / r.height) * 100}%`; });
+  main.addEventListener('pointerleave', () => main.classList.remove('hz'));
+  main.addEventListener('pointermove', (ev) => { if (ev.pointerType !== 'mouse') { main.classList.remove('hz'); return; } main.classList.add('hz'); const z = $('.zoom', main); if (!z) return; const r = main.getBoundingClientRect(); z.style.backgroundPosition = `${((ev.clientX - r.left) / r.width) * 100}% ${((ev.clientY - r.top) / r.height) * 100}%`; });
   /* lightbox com zoom: pinça/duplo toque/arrastar (celular), roda do mouse (PC), setas e deslize para trocar de foto */
   const lightbox = (start, z0) => {
     const urls = media.filter((m) => m.t === 'img').map((m) => m.url); if (!urls.length) return;
@@ -113,7 +114,9 @@ export default async function product({ params }) {
   { const act = new Set(); const openZoom = () => { const img = $('img', main); if (!img || $('.lb')) return; const cur = media.filter((m) => m.t === 'img').findIndex((m) => m.url === img.getAttribute('src')); lightbox(Math.max(0, cur), 2); };
     main.addEventListener('pointerdown', (ev) => { if (ev.pointerType !== 'touch') return; act.add(ev.pointerId); if (act.size === 2) openZoom(); });
     const off = (ev) => act.delete(ev.pointerId); main.addEventListener('pointerup', off); main.addEventListener('pointercancel', off);
-    main.addEventListener('gesturestart', (ev) => ev.preventDefault()); }
+    main.addEventListener('gesturestart', (ev) => ev.preventDefault());
+    const tch = (ev) => { if (ev.touches.length >= 2) { ev.preventDefault(); openZoom(); } };
+    main.addEventListener('touchstart', tch, { passive: false }); main.addEventListener('touchmove', tch, { passive: false }); }
   main.addEventListener('click', () => { const img = $('img', main); if (!img) return; const cur = media.filter((m) => m.t === 'img').findIndex((m) => img.src.endsWith(m.url) || m.url === img.getAttribute('src')); lightbox(Math.max(0, cur)); });
   $('#sizes') && $('#sizes').addEventListener('click', (ev) => { const b = ev.target.closest('.size'); if (!b || b.disabled) return; $$('#sizes .size').forEach((x) => x.classList.toggle('on', x === b)); sel.size = b.dataset.size; $('#size-sel').textContent = '• ' + sel.size; $('#size-err').hidden = true;
     const big = /^[3-9]XG$/i.test(sel.size) ? BIG : 0; const pe = $('.pbox .price'), px = $('.pbox .pix b');   // preço exibido acompanha o acréscimo do tamanho
