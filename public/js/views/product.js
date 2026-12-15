@@ -116,7 +116,13 @@ export default async function product({ params }) {
     const off = (ev) => act.delete(ev.pointerId); main.addEventListener('pointerup', off); main.addEventListener('pointercancel', off);
     main.addEventListener('gesturestart', (ev) => ev.preventDefault());
     const tch = (ev) => { if (ev.touches.length >= 2) { ev.preventDefault(); openZoom(); } };
-    main.addEventListener('touchstart', tch, { passive: false }); main.addEventListener('touchmove', tch, { passive: false }); }
+    main.addEventListener('touchstart', tch, { passive: false }); main.addEventListener('touchmove', tch, { passive: false });
+    /* iOS Safari: bloqueia o zoom da página inteira com pinça sobre a foto / tela cheia (vale para a loja toda, instalado uma vez) */
+    if (!window.__pdpGest) { window.__pdpGest = true; const zone = (t) => t && t.closest && t.closest('#mainimg, .lb');
+      ['gesturestart', 'gesturechange', 'gestureend'].forEach((n) => document.addEventListener(n, (ev) => { if (zone(ev.target)) ev.preventDefault(); }, { passive: false }));
+      document.addEventListener('touchmove', (ev) => { if (ev.touches.length > 1 && zone(ev.target)) ev.preventDefault(); }, { passive: false }); }
+    /* se a página ficou "encolhida" por uma pinça anterior (o iPhone mantém o zoom entre telas da loja), volta ao tamanho normal */
+    if (window.visualViewport && window.visualViewport.scale < 0.98) { const mv = document.querySelector('meta[name=viewport]'); if (mv) { const c = mv.content; mv.content = c + ',minimum-scale=1,maximum-scale=1'; setTimeout(() => { mv.content = c; }, 400); } } }
   main.addEventListener('click', () => { const img = $('img', main); if (!img) return; const cur = media.filter((m) => m.t === 'img').findIndex((m) => img.src.endsWith(m.url) || m.url === img.getAttribute('src')); lightbox(Math.max(0, cur)); });
   $('#sizes') && $('#sizes').addEventListener('click', (ev) => { const b = ev.target.closest('.size'); if (!b || b.disabled) return; $$('#sizes .size').forEach((x) => x.classList.toggle('on', x === b)); sel.size = b.dataset.size; $('#size-sel').textContent = '• ' + sel.size; $('#size-err').hidden = true;
     const big = /^[3-9]XG$/i.test(sel.size) ? BIG : 0; const pe = $('.pbox .price'), px = $('.pbox .pix b');   // preço exibido acompanha o acréscimo do tamanho
