@@ -162,6 +162,7 @@ r.get('/cron/abandoned', wrap(async (req, res) => {
   else if (!/^vercel-cron/i.test(req.get('user-agent') || '')) throw new HttpError(401, 'Não autorizado.');
   const out = { carrinho: await require('../lib/abandoned').run() };
   try { out.marketing = await require('../lib/marketing').processQueue(); } catch (e) { out.marketing = { error: e.message }; }
+  try { out.rastreio = await require('../lib/rastreio').run(); } catch (e) { console.error('rastreio', e.message); out.rastreio = { error: e.message }; }
   res.json(out);
 }));
 
