@@ -3,8 +3,8 @@
  * Não soma com cupom. Liga e desliga sozinha pelas datas abaixo (horário de Brasília). */
 const { q } = require('../db');
 
-const START = Date.parse('2026-12-09T00:00:00-03:00');
-const END = Date.parse('2026-12-10T00:00:00-03:00');
+const START = Date.parse('2026-12-21T00:00:00-03:00');   // reativada em 21/12 (última do ano)
+const END = Date.parse('2026-12-22T00:00:00-03:00');
 const NONE = { active: false, discount: 0, pixAdjust: 0, free: 0, missing: 0 };
 
 async function buy2get1(lines, pixPct, now = Date.now()) {
