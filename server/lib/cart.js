@@ -2,7 +2,7 @@ const { q, setting } = require('../db');
 const { pricing } = require('./catalog');
 const { HttpError, onlyDigits } = require('./util');
 const superfrete = require('./superfrete');
-const { buy2get1, persFree } = require('./promo');
+const { buy2get1, bootGift, persFree } = require('./promo');
 
 /* ---------- FRETE ----------
  * quoteStock() é o ponto único para trocar a estimativa por uma API real (Melhor Envio, Correios, Frenet…).
@@ -174,8 +174,10 @@ async function priceCart({ items, cep, method, coupon, userId, email, cpf }) {
   // Regra da loja: UM cupom por pedido, e cada pessoa só pode usar cada cupom uma vez.
   const codes = [...new Set(String(coupon || '').toUpperCase().split(/[\s,;+]+/).filter(Boolean))];
   if (codes.length > 1) throw new HttpError(400, 'Use apenas um cupom por pedido.');
-  const promo = await buy2get1(lines, parseFloat(setting('pix_pct', '5')));
-  if (promo.discount && codes.length) throw new HttpError(400, 'Cupom não soma com a promoção Compre 2, Leve 3.');
+  const pixP = parseFloat(setting('pix_pct', '5'));
+  const promoA = await buy2get1(lines, pixP), promoB = await bootGift(lines, pixP);
+  const promo = promoB.discount > promoA.discount ? promoB : promoA;
+  if (promo.discount && codes.length) throw new HttpError(400, promo.kind === 'boot' ? 'Cupom não soma com a promoção Chuteira + Camisa grátis.' : 'Cupom não soma com a promoção Compre 2, Leve 3.');
   const coups = []; let merch = promo.discount, freeShip = false, shipping = shippingRaw;
   for (const code of codes) {
     const c = await checkCoupon(code, lines, { userId, email, cpf });
